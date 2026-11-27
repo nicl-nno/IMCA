@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "sha256": {
+    "experiments/source_memory_evidence/.gitattributes": "69dfc4ece2b5c943a58158a14e206273d33014c59c6b0d0dda40e9c032467216",
+    "experiments/source_memory_evidence/expected-summary.json": "fed48d028a5dac0a08f2c7d10e86e8740d632d1c751b4dd7c1bb8a533fd74bc5",
+    "experiments/source_memory_evidence/interventions.json": "0d67caaceefd8a5c5206cd5964d901fd1b7bed776a3e6e548dabd128e6fa68b8",
+    "experiments/source_memory_evidence/licenses/click-LICENSE.rst": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+    "experiments/source_memory_evidence/licenses/starlette-LICENSE.md": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf",
+    "experiments/source_memory_evidence/protocol.json": "034e7a694c7f000fef7b810a12ec9bf103fa99b1c80b4a72bed78a31f8a97dac",
+    "experiments/source_memory_evidence/retrieval.json": "1398facedb335091a87aae6439caf05349f0c8f9404d35d27de1c920fb5c0440",
+    "experiments/source_memory_evidence/whole-tasks.json": "45fbaaed793b117b527b8c3b9352e43ee07bb4c02031f5e3a42a4ff5cf692573"
+  },
+  "frozen_input_sha256": {
+    "new-retrieval-1/sources/source-140d2977cc0d/source-manifest.json": "d52a9c2b62ca88ed057e8d0b2e0b7f0b98587121e833cf331a5dc3495230d125",
+    "click-replication-1/sources/source-967ee733e699/source-manifest.json": "167ad471ffb471372a4b97e80567dc717c5c6db345efce982e8f70df05e2bc80",
+    "new-retrieval-1/selected-index.json": "67f7e2890221a72b3f534ba4ee6133b7ddaac63564a5eb5b4b4988bb912755f9",
+    "new-retrieval-1/runs/comparison-7ae56b405e14/documents.json": "308d3e87028c25fd172815d05a8d8ab348dc49db2afcde77a12d801e9ee523ff",
+    "new-retrieval-1/indices/newretrieval75d13e6462bd/projection.json": "a2de47765ed6afd6fa0d19e4b63b2b83100319888a9c5569c9e74075d74e4fd0",
+    "new-retrieval-1/runs/comparison-7ae56b405e14/mapped-tasks.json": "440c46640efc69ecd9bfa2accaa48196e0a085fbb509cdb2c7253f8941911d8d",
+    "new-retrieval-1/runs/comparison-7ae56b405e14/baseline-rankings.json": "0b35c170cae09fa34c17efaec47f164daea60cead3806ec829bcd550495e2d98",
+    "direct-source-comparison-1/runs/direct-1cfcb59a0d2d/predictions.json": "dbfd3db3ebcb7b698ef7ee39d1f39e3cbd8d9e9a95d8031376ee711404bbe31a",
+    "direct-source-comparison-1/routing-diagnosis-v1/runs/routing-52a683859f47/revised-predictions.json": "31b678ddd71c265bf99b9a0b20b6e45641db97b1be3b910ccf9d3e2e6b0948d2",
+    "click-replication-1/runs/replication-3199dc7a65fd/predictions.json": "281da9f45013dd3fa57d548e1df7a494bf869c13557451556176e83ac26401ab",
+    "click-replication-1/runs/replication-3199dc7a65fd/documents.json": "991f9a619837482939edc446b65f03e3226b045b3b5bbbc37ac1eaffaa62a7bf",
+    "new-retrieval-1/sources/source-140d2977cc0d/excluded-scopes.json": "d088f5f5ca531d5cb0ed86cd78b5146af9de85df7861aca338400b61b75dc39b",
+    "direct-source-comparison-1/runs/direct-1cfcb59a0d2d/native-ranked-rows.json": "a545d12c19014da6eb087444508f789fcf86b0e56778e863609fdda02e9273a9",
+    "direct-source-comparison-1/routing-diagnosis-v1/runs/routing-52a683859f47/routing-decisions.json": "303a15a09632261800ede6c97305cc22f4419f3e4e0ef9245937493eec11c5ad",
+    "click-replication-1/runs/replication-3199dc7a65fd/mapped-tasks.json": "d0c592d679a495c7f6539e561cb81e4408b9d4c69607c00e7489c19e757768a5",
+    "click-replication-1/sources/source-967ee733e699/excluded-scopes.json": "6bc70b7c7e351e93b98a7daf1be827621d41ba3ba2f7de846df7c832493f9194",
+    "click-replication-1/runs/replication-3199dc7a65fd/native-ranked-rows.json": "d64f74a2edfa1f0d70cb80a64e8174bae2fd68cf2c71531bb02283a3b371bf30",
+    "click-replication-1/runs/replication-3199dc7a65fd/routing-decisions.json": "41391f128660520efc84016b0f52e868a0d4a5129947fb536f92097a0c747cca",
+    "new-retrieval-1/runs/comparison-7ae56b405e14/evaluated-actions.json": "c1b4e80bf66c50ab9466b05f0aea76a3661a4c4f9838cb58eef6e51f48cacd9a",
+    "whole-task-recovery-1/runs/task-recovery-375f39674062/task-outcomes.json": "307bd5f6af0ee0acb7f384c464345b72528cfe3bcfc3ac1b306f833c10f928fa",
+    "new-retrieval-1/sources/source-140d2977cc0d/result.json": "f917607289a66edd9e8dc8631e8980027b498538031d86d80d58ac6a62774161",
+    "click-replication-1/sources/source-967ee733e699/result.json": "023bc3f873fb93fd998322c1038802da26612d9c6b0918f6ddb149e874329b78",
+    "click-replication-1/runs/replication-3199dc7a65fd/summary.json": "d39cfa40765a1d0ca951941e061cc66b89af7f0bd52609da13b86a5b4fcd4741",
+    "direct-source-comparison-1/routing-diagnosis-v1/runs/routing-52a683859f47/summary.json": "2dc88687153a0352acc838f6a57bd779e192c87c0f075dec7844aa74c16c0fb2",
+    "new-retrieval-1/runs/comparison-7ae56b405e14/summary.json": "f5ede48a869fdb0dccc31cdc129d4e44e1db3440371e47272e67b1775b5c8192",
+    "whole-task-recovery-1/runs/task-recovery-375f39674062/summary.json": "cee107df10eb3bb6904e4bb5b0a9ac1d81b9e5ff2cc3d4f59bb1da7bda41e331"
+  }
+}

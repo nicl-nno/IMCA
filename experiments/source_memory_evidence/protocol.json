@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "top_k": 5,
+  "source_snapshots": {
+    "starlette": {
+      "repository": "https://github.com/encode/starlette",
+      "commit": "1a8efba9c802c0631c827ce431af9b0546e34ccd"
+    },
+    "click": {
+      "repository": "https://github.com/pallets/click",
+      "commit": "874ca2bc1c30d93a4ac6e36a15ed685eafe89097"
+    }
+  },
+  "imca": {
+    "commit": "f2ba7ea95ff831acbd53317699a88a3ac23ef3e2",
+    "code_search_sha256": "43c2ddb1af69fcca5ebe2659a02aae94820e6ed1f283e5de6ae6f03c85fac25d",
+    "structural_index_sha256": "8b5620969960dca8d0e3d7ea025ce0cc9f4f0bdaf1b95fef49512ae6a66d3b89",
+    "scip_python_version": "0.6.8",
+    "node_version": "22.23.4"
+  },
+  "native": {
+    "version": "0.12.1",
+    "binary_sha256": "39f6a789cd858d7428561ac5afaefb9a47b018dcba0ad6fa41ae71a45e0ed656",
+    "operation": "search_graph",
+    "query": "same natural question",
+    "file_pattern": "literal source-relative file",
+    "limit": 5,
+    "offset": 0,
+    "format": "json",
+    "max_output_tokens": 8192,
+    "include_connected": false,
+    "unmapped_slots": {
+      "starlette": 8,
+      "click": 2
+    },
+    "unmapped_slots_replaced": false,
+    "external_reranking": false
+  },
+  "routing": {
+    "starlette": "Revised after observing original direct results; development diagnosis.",
+    "click": "Question templates, routing and method wrappers frozen before source outcomes.",
+    "class_anchor": "unique exact class name and source path from corpus metadata",
+    "module_operation": "file_symbols",
+    "class_operation": "contained_by",
+    "ambiguous_anchor": "abstain"
+  },
+  "interventions": {
+    "population": "all original Starlette file-scope ranking-loss target pairs",
+    "selector_input": [
+      "candidate signal contributions",
+      "candidate corpus order",
+      "one known missing target",
+      "cutoff"
+    ],
+    "alpha_grid": [
+      0,
+      0.25,
+      0.5,
+      2,
+      4
+    ],
+    "signal_order": [
+      "structural_order",
+      "bm25",
+      "edge_frequency",
+      "graph_degree",
+      "id_overlap"
+    ],
+    "action_priority": [
+      "absolute distance of alpha from one",
+      "signal order",
+      "alpha"
+    ],
+    "score_ties": [
+      "corpus order",
+      "original candidate position"
+    ],
+    "safe_recovery": "recover supplied target, preserve task score and retain other originally retrieved reference declarations",
+    "whole_task_probe": "missing reference with closest baseline rank, then ID; at most one action for the entire question",
+    "whole_task_status": "exploratory follow-up on previously evaluated Starlette questions"
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 731029,
+    "random_generator": "Python random.Random",
+    "clusters": "source files; retain every task in each sampled cluster",
+    "percentile_indices_zero_based": [
+      249,
+      9749
+    ]
+  },
+  "reproduction_scope": "Scores, class-anchor routing, action selection and numerical ranking replay from frozen evidence; excludes fresh index construction and coding-agent execution",
+  "commands": [
+    "python experiments/analyze_source_memory_results.py",
+    "python -m unittest discover -s experiments -p test_source_memory_analysis.py"
+  ]
+}
