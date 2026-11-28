@@ -1,0 +1,121 @@
+{
+  "scope": "27 selected HaluMem Memory Conflict error cases where flat BM25 retrieves reference evidence and strict temporal filtering misses it",
+  "case_count": 27,
+  "policies": {
+    "flat_bm25": {
+      "retrieval": {
+        "hit5": 1.0,
+        "recall5": 0.8271604938271605,
+        "stale_slots": 101,
+        "cases_with_out_of_slice": 27,
+        "out_of_slice_case_rate": 1.0
+      },
+      "semantic": {
+        "n": 27,
+        "consistent": 20,
+        "conflicting": 7,
+        "underdetermined": 0,
+        "conflict_none": 18,
+        "temporal_update": 4,
+        "true_conflict": 5,
+        "out_of_slice_none": 0,
+        "out_of_slice_relevant": 23,
+        "out_of_slice_harmful": 4,
+        "reference_evidence_present": 24,
+        "answer_inferable": 20
+      }
+    },
+    "strict_temporal": {
+      "retrieval": {
+        "hit5": 0.0,
+        "recall5": 0.0,
+        "stale_slots": 0,
+        "cases_with_out_of_slice": 0,
+        "out_of_slice_case_rate": 0.0
+      },
+      "semantic": {
+        "n": 27,
+        "consistent": 25,
+        "conflicting": 2,
+        "underdetermined": 0,
+        "conflict_none": 23,
+        "temporal_update": 3,
+        "true_conflict": 1,
+        "out_of_slice_none": 27,
+        "out_of_slice_relevant": 0,
+        "out_of_slice_harmful": 0,
+        "reference_evidence_present": 2,
+        "answer_inferable": 11
+      }
+    },
+    "query_aware": {
+      "retrieval": {
+        "hit5": 0.4444444444444444,
+        "recall5": 0.3333333333333333,
+        "stale_slots": 17,
+        "cases_with_out_of_slice": 17,
+        "out_of_slice_case_rate": 0.6296296296296297
+      },
+      "semantic": {
+        "n": 27,
+        "consistent": 24,
+        "conflicting": 3,
+        "underdetermined": 0,
+        "conflict_none": 17,
+        "temporal_update": 7,
+        "true_conflict": 3,
+        "out_of_slice_none": 10,
+        "out_of_slice_relevant": 15,
+        "out_of_slice_harmful": 2,
+        "reference_evidence_present": 12,
+        "answer_inferable": 17
+      }
+    },
+    "transition_aware": {
+      "retrieval": {
+        "hit5": 0.1111111111111111,
+        "recall5": 0.1111111111111111,
+        "stale_slots": 15,
+        "cases_with_out_of_slice": 15,
+        "out_of_slice_case_rate": 0.5555555555555556
+      },
+      "semantic": {
+        "n": 27,
+        "consistent": 26,
+        "conflicting": 1,
+        "underdetermined": 0,
+        "conflict_none": 21,
+        "temporal_update": 5,
+        "true_conflict": 1,
+        "out_of_slice_none": 12,
+        "out_of_slice_relevant": 9,
+        "out_of_slice_harmful": 6,
+        "reference_evidence_present": 5,
+        "answer_inferable": 13
+      }
+    },
+    "before_aware": {
+      "retrieval": {
+        "hit5": 0.037037037037037035,
+        "recall5": 0.037037037037037035,
+        "stale_slots": 1,
+        "cases_with_out_of_slice": 1,
+        "out_of_slice_case_rate": 0.037037037037037035
+      },
+      "semantic": {
+        "n": 27,
+        "consistent": 24,
+        "conflicting": 3,
+        "underdetermined": 0,
+        "conflict_none": 23,
+        "temporal_update": 2,
+        "true_conflict": 2,
+        "out_of_slice_none": 26,
+        "out_of_slice_relevant": 0,
+        "out_of_slice_harmful": 1,
+        "reference_evidence_present": 3,
+        "answer_inferable": 10
+      }
+    }
+  }
+}
