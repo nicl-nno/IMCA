@@ -2,6 +2,7 @@ import json
 import os
 import time
 import urllib.request
+import http.client
 import urllib.error
 from collections import Counter
 from datetime import datetime, timezone
@@ -311,13 +312,37 @@ def call_decider(state, questions):
         method="POST",
     )
 
-    with urllib.request.urlopen(
-        request,
-        timeout=120,
-    ) as response:
-        return json.loads(
-            response.read().decode("utf-8")
-        )
+    last_error = None
+
+    for attempt in range(1, 4):
+        try:
+            with urllib.request.urlopen(
+                request,
+                timeout=120,
+            ) as response:
+                return json.loads(
+                    response.read().decode("utf-8")
+                )
+
+        except (
+            urllib.error.URLError,
+            TimeoutError,
+            http.client.RemoteDisconnected,
+            ConnectionResetError,
+            ConnectionAbortedError,
+        ) as exc:
+            last_error = exc
+
+            print(
+                f"Network error "
+                f"(attempt {attempt}/3): {exc}",
+                flush=True,
+            )
+
+            if attempt < 3:
+                time.sleep(15 * attempt)
+
+    raise last_error
 
 
 def bool_from_noul(answer, threshold=0.5):

@@ -872,5 +872,4261 @@
       "consistency": "gen-dec-1795848860-36L0OG7LyE6B3HrcQf9r",
       "evidence": "gen-dec-1795848866-zb2GeJqMLewB8Izatt1d"
     }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-005__strict_temporal",
+    "case_id": "halumem-memory-conflict-005",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Donald Brown decide to stop participating in endurance events after the half-marathon on Sep 04, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8837680126740695,
+        "conflicting": 0.006926273523700025,
+        "underdetermined": 0.1093057138022305
+      },
+      "conflict_type": {
+        "none": 0.8824273165144307,
+        "true_conflict": 0.012315160739189814,
+        "temporal_update": 0.10525752274637953
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9977950541822489,
+        "relevant": 0.0007215815505719824,
+        "harmful": 0.0014833642671789413
+      },
+      "reference_evidence_present_yes": 0.0009814518938127507,
+      "answer_inferable_yes": 0.07882437850186425
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849223-D6IHIqhKqDonq6KWkAK8",
+      "evidence": "gen-dec-1795849229-Iqb4I2vDGuej1Sra7etD"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-005__transition_aware",
+    "case_id": "halumem-memory-conflict-005",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Donald Brown decide to stop participating in endurance events after the half-marathon on Sep 04, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7624952884760606,
+        "conflicting": 0.09369675040120974,
+        "underdetermined": 0.14380796112272956
+      },
+      "conflict_type": {
+        "none": 0.11451793479396949,
+        "true_conflict": 0.04179654018751517,
+        "temporal_update": 0.8436855250185155
+      },
+      "out_of_slice_evidence": {
+        "none": 0.00365316602058928,
+        "relevant": 0.916597712543377,
+        "harmful": 0.07974912143603378
+      },
+      "reference_evidence_present_yes": 0.06602583833063781,
+      "answer_inferable_yes": 0.8476623544964785
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849235-Jpk3Qs6hQSgXQa6A3Uu1",
+      "evidence": "gen-dec-1795849241-ebaAkJD7GDPM20dGBaPH"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-006__before_aware",
+    "case_id": "halumem-memory-conflict-006",
+    "retrieval_policy": "before_aware",
+    "query": "Did Sarah Garcia express skepticism about romance novels after the book club meeting on Jan 30, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9384682514241839,
+        "conflicting": 0.0024437738349394134,
+        "underdetermined": 0.059087974740876736
+      },
+      "conflict_type": {
+        "none": 0.9833121272664939,
+        "true_conflict": 0.0033438379091203637,
+        "temporal_update": 0.013344034824385615
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9987356450161201,
+        "relevant": 0.000344826242529902,
+        "harmful": 0.0009195287413500684
+      },
+      "reference_evidence_present_yes": 0.03167722061868649,
+      "answer_inferable_yes": 0.3309425506135507
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849246-HWpBhaJHc1VMOxaAyEHS",
+      "evidence": "gen-dec-1795849252-TB62FNN5bfNWA7TpltGs"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-006__flat_bm25",
+    "case_id": "halumem-memory-conflict-006",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Sarah Garcia express skepticism about romance novels after the book club meeting on Jan 30, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.761828625903957,
+        "conflicting": 0.086704911564106,
+        "underdetermined": 0.15146646253193696
+      },
+      "conflict_type": {
+        "none": 0.4083945048064845,
+        "true_conflict": 0.052921995057590245,
+        "temporal_update": 0.5386835001359253
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006292017420782481,
+        "relevant": 0.8931842146920289,
+        "harmful": 0.10052376788718846
+      },
+      "reference_evidence_present_yes": 0.2418983923362639,
+      "answer_inferable_yes": 0.7111821932877775
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849258-h5UxYc4Lulf3HE4nEGi6",
+      "evidence": "gen-dec-1795849264-XDjvuB9VWGVbwjlpDzeV"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-006__query_aware",
+    "case_id": "halumem-memory-conflict-006",
+    "retrieval_policy": "query_aware",
+    "query": "Did Sarah Garcia express skepticism about romance novels after the book club meeting on Jan 30, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8199100218289904,
+        "conflicting": 0.029159916672910777,
+        "underdetermined": 0.1509300614980988
+      },
+      "conflict_type": {
+        "none": 0.8235984156024339,
+        "true_conflict": 0.026057007424906204,
+        "temporal_update": 0.15034457697265996
+      },
+      "out_of_slice_evidence": {
+        "none": 0.004815613845420847,
+        "relevant": 0.9001218658105012,
+        "harmful": 0.09506252034407787
+      },
+      "reference_evidence_present_yes": 0.3591171815135963,
+      "answer_inferable_yes": 0.6655697839722847
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849270-LNbtWmjPoHTicOZSpuiH",
+      "evidence": "gen-dec-1795849276-kPZ3QPbIOKoLZIyOqubB"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-006__strict_temporal",
+    "case_id": "halumem-memory-conflict-006",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Sarah Garcia express skepticism about romance novels after the book club meeting on Jan 30, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9384682514241839,
+        "conflicting": 0.0024437738349394134,
+        "underdetermined": 0.059087974740876736
+      },
+      "conflict_type": {
+        "none": 0.9833121272664939,
+        "true_conflict": 0.0033438379091203637,
+        "temporal_update": 0.013344034824385615
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9987356450161201,
+        "relevant": 0.000344826242529902,
+        "harmful": 0.0009195287413500684
+      },
+      "reference_evidence_present_yes": 0.03167722061868649,
+      "answer_inferable_yes": 0.3309425506135507
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849509-wdsKoRq8pcFOFZz6lQxJ",
+      "evidence": "gen-dec-1795849515-QfmarvLBYpCf6W9qpzRS"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-006__transition_aware",
+    "case_id": "halumem-memory-conflict-006",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Sarah Garcia express skepticism about romance novels after the book club meeting on Jan 30, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6383281635588471,
+        "conflicting": 0.21087985033074172,
+        "underdetermined": 0.1507919861104111
+      },
+      "conflict_type": {
+        "none": 0.055782660216299434,
+        "true_conflict": 0.09946629683099945,
+        "temporal_update": 0.8447510429527011
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006085300311540121,
+        "relevant": 0.8183959470229202,
+        "harmful": 0.1755187526655398
+      },
+      "reference_evidence_present_yes": 0.18809492484421156,
+      "answer_inferable_yes": 0.43286273344351867
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849521-hWDybpi7Yu0EXaeIxFGb",
+      "evidence": "gen-dec-1795849526-lvLOOxkdCXyK7Qj4go8z"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-007__before_aware",
+    "case_id": "halumem-memory-conflict-007",
+    "retrieval_policy": "before_aware",
+    "query": "Did Donna Gonzalez find her cat distracting during her late-night composing session on 2035-11-26?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9109213569427007,
+        "conflicting": 0.0040348479339944125,
+        "underdetermined": 0.08504379512330487
+      },
+      "conflict_type": {
+        "none": 0.9321872230337619,
+        "true_conflict": 0.008217313552093146,
+        "temporal_update": 0.05959546341414497
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9978028749397344,
+        "relevant": 0.0006631701570338806,
+        "harmful": 0.0015339549032315706
+      },
+      "reference_evidence_present_yes": 0.04789709343350869,
+      "answer_inferable_yes": 0.09847797823909203
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849537-evl0T0WIYwm00KvL9Y6G",
+      "evidence": "gen-dec-1795849543-iwc2DaNDQeDLE5sFATKv"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-007__flat_bm25",
+    "case_id": "halumem-memory-conflict-007",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Donna Gonzalez find her cat distracting during her late-night composing session on 2035-11-26?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9055887960586141,
+        "conflicting": 0.03295091822038502,
+        "underdetermined": 0.06146028572100086
+      },
+      "conflict_type": {
+        "none": 0.9299136927751273,
+        "true_conflict": 0.03708129398257952,
+        "temporal_update": 0.03300501324229303
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0283464939932384,
+        "relevant": 0.9125911268687672,
+        "harmful": 0.0590623791379944
+      },
+      "reference_evidence_present_yes": 0.9935476436347268,
+      "answer_inferable_yes": 0.9989904087489452
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849549-jS02fYKOAxHRt51KBX0x",
+      "evidence": "gen-dec-1795849555-rJrwcXfKuDsfNtWRq8rQ"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-007__query_aware",
+    "case_id": "halumem-memory-conflict-007",
+    "retrieval_policy": "query_aware",
+    "query": "Did Donna Gonzalez find her cat distracting during her late-night composing session on 2035-11-26?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9109213569427007,
+        "conflicting": 0.0040348479339944125,
+        "underdetermined": 0.08504379512330487
+      },
+      "conflict_type": {
+        "none": 0.9321872230337619,
+        "true_conflict": 0.008217313552093146,
+        "temporal_update": 0.05959546341414497
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9978028749397344,
+        "relevant": 0.0006631701570338806,
+        "harmful": 0.0015339549032315706
+      },
+      "reference_evidence_present_yes": 0.04789709343350869,
+      "answer_inferable_yes": 0.09847797823909203
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849560-88uCmBm9LKfJqAX3tLHU",
+      "evidence": "gen-dec-1795849566-nc58AwUkzGCzmFiuDbB0"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-007__strict_temporal",
+    "case_id": "halumem-memory-conflict-007",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Donna Gonzalez find her cat distracting during her late-night composing session on 2035-11-26?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9109213569427007,
+        "conflicting": 0.0040348479339944125,
+        "underdetermined": 0.08504379512330487
+      },
+      "conflict_type": {
+        "none": 0.9321872230337619,
+        "true_conflict": 0.008217313552093146,
+        "temporal_update": 0.05959546341414497
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9978028749397344,
+        "relevant": 0.0006631701570338806,
+        "harmful": 0.0015339549032315706
+      },
+      "reference_evidence_present_yes": 0.04789709343350869,
+      "answer_inferable_yes": 0.09847797823909203
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849572-nto2WiElAauC70dXyVk9",
+      "evidence": "gen-dec-1795849578-pL4GA6sxE6nVTsjen7mX"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-007__transition_aware",
+    "case_id": "halumem-memory-conflict-007",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Donna Gonzalez find her cat distracting during her late-night composing session on 2035-11-26?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9109213569427007,
+        "conflicting": 0.0040348479339944125,
+        "underdetermined": 0.08504379512330487
+      },
+      "conflict_type": {
+        "none": 0.9321872230337619,
+        "true_conflict": 0.008217313552093146,
+        "temporal_update": 0.05959546341414497
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9978028749397344,
+        "relevant": 0.0006631701570338806,
+        "harmful": 0.0015339549032315706
+      },
+      "reference_evidence_present_yes": 0.04789709343350869,
+      "answer_inferable_yes": 0.09847797823909203
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849583-seone18UDYMseIFLSxu1",
+      "evidence": "gen-dec-1795849589-xpX4NKL7SLb995xFbD59"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-008__before_aware",
+    "case_id": "halumem-memory-conflict-008",
+    "retrieval_policy": "before_aware",
+    "query": "Did Williams Donna have children in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8860068043758154,
+        "conflicting": 0.0056801337456840175,
+        "underdetermined": 0.10831306187850073
+      },
+      "conflict_type": {
+        "none": 0.9917691055733283,
+        "true_conflict": 0.0023385668711790124,
+        "temporal_update": 0.005892327555492673
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9982716130527889,
+        "relevant": 0.0008012009728712316,
+        "harmful": 0.0009271859743399707
+      },
+      "reference_evidence_present_yes": 0.00030826150376536996,
+      "answer_inferable_yes": 0.00022875093456602088
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849595-OQ5zN1ld3o0bdclTisXP",
+      "evidence": "gen-dec-1795849600-09mwKrpbzmMwEV26SyHZ"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-008__flat_bm25",
+    "case_id": "halumem-memory-conflict-008",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Williams Donna have children in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6366064878726113,
+        "conflicting": 0.02104525142542159,
+        "underdetermined": 0.34234826070196717
+      },
+      "conflict_type": {
+        "none": 0.9344037350370369,
+        "true_conflict": 0.020417292776218034,
+        "temporal_update": 0.04517897218674496
+      },
+      "out_of_slice_evidence": {
+        "none": 0.007290552370842423,
+        "relevant": 0.5133469389957163,
+        "harmful": 0.4793625086334415
+      },
+      "reference_evidence_present_yes": 0.9869702045851572,
+      "answer_inferable_yes": 0.19768862861924594
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849606-PxJHanS0NerggRvehq3s",
+      "evidence": "gen-dec-1795849612-1GAjcwxLXocFTxebSVPI"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-008__query_aware",
+    "case_id": "halumem-memory-conflict-008",
+    "retrieval_policy": "query_aware",
+    "query": "Did Williams Donna have children in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8860068043758154,
+        "conflicting": 0.0056801337456840175,
+        "underdetermined": 0.10831306187850073
+      },
+      "conflict_type": {
+        "none": 0.9917691055733283,
+        "true_conflict": 0.0023385668711790124,
+        "temporal_update": 0.005892327555492673
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9982716130527889,
+        "relevant": 0.0008012009728712316,
+        "harmful": 0.0009271859743399707
+      },
+      "reference_evidence_present_yes": 0.00030826150376536996,
+      "answer_inferable_yes": 0.00022875093456602088
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849618-kZSJ2suRyvadKmW92Z5W",
+      "evidence": "gen-dec-1795849624-IQZRL17dGKacupa3NHz5"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-008__strict_temporal",
+    "case_id": "halumem-memory-conflict-008",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Williams Donna have children in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8860068043758154,
+        "conflicting": 0.0056801337456840175,
+        "underdetermined": 0.10831306187850073
+      },
+      "conflict_type": {
+        "none": 0.9917691055733283,
+        "true_conflict": 0.0023385668711790124,
+        "temporal_update": 0.005892327555492673
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9982716130527889,
+        "relevant": 0.0008012009728712316,
+        "harmful": 0.0009271859743399707
+      },
+      "reference_evidence_present_yes": 0.00030826150376536996,
+      "answer_inferable_yes": 0.00022875093456602088
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849630-m7c3g3RSt22hAoh2GCql",
+      "evidence": "gen-dec-1795849636-I3LlfuUwRbr4uu09s1E7"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-008__transition_aware",
+    "case_id": "halumem-memory-conflict-008",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Williams Donna have children in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8860068043758154,
+        "conflicting": 0.0056801337456840175,
+        "underdetermined": 0.10831306187850073
+      },
+      "conflict_type": {
+        "none": 0.9917691055733283,
+        "true_conflict": 0.0023385668711790124,
+        "temporal_update": 0.005892327555492673
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9982716130527889,
+        "relevant": 0.0008012009728712316,
+        "harmful": 0.0009271859743399707
+      },
+      "reference_evidence_present_yes": 0.00030826150376536996,
+      "answer_inferable_yes": 0.00022875093456602088
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849641-PEaVy2RjSawVwqV5wdAU",
+      "evidence": "gen-dec-1795849647-5sh5Bu89JMV6Z5vJ4bQ5"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-009__before_aware",
+    "case_id": "halumem-memory-conflict-009",
+    "retrieval_policy": "before_aware",
+    "query": "Did Donna's strategic shift to mobile device refurbishment begin in 2024?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6548042687068211,
+        "conflicting": 0.005251170839087677,
+        "underdetermined": 0.33994456045409127
+      },
+      "conflict_type": {
+        "none": 0.8947891062349185,
+        "true_conflict": 0.006077423255360668,
+        "temporal_update": 0.09913347050972093
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9959169057219875,
+        "relevant": 0.0013854152686328602,
+        "harmful": 0.00269767900937956
+      },
+      "reference_evidence_present_yes": 0.26548100963824606,
+      "answer_inferable_yes": 0.0740508202684124
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849653-ByzZDKQ4haOnRAf1Ppcf",
+      "evidence": "gen-dec-1795849659-nRCa4hDeb3WgMF5xCUZs"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-009__flat_bm25",
+    "case_id": "halumem-memory-conflict-009",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Donna's strategic shift to mobile device refurbishment begin in 2024?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8651522634665284,
+        "conflicting": 0.03771654058776694,
+        "underdetermined": 0.0971311959457047
+      },
+      "conflict_type": {
+        "none": 0.8494688966435665,
+        "true_conflict": 0.02541808228313965,
+        "temporal_update": 0.12511302107329403
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0024708248409576823,
+        "relevant": 0.946645234525241,
+        "harmful": 0.05088394063380135
+      },
+      "reference_evidence_present_yes": 0.9952279174942803,
+      "answer_inferable_yes": 0.7556457996069866
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849665-3OGON7e8t4GjBrxMljUn",
+      "evidence": "gen-dec-1795849671-1U2vv8sGPJiwndnjk1d9"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-009__query_aware",
+    "case_id": "halumem-memory-conflict-009",
+    "retrieval_policy": "query_aware",
+    "query": "Did Donna's strategic shift to mobile device refurbishment begin in 2024?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8651522634665284,
+        "conflicting": 0.03771654058776694,
+        "underdetermined": 0.0971311959457047
+      },
+      "conflict_type": {
+        "none": 0.8494688966435665,
+        "true_conflict": 0.02541808228313965,
+        "temporal_update": 0.12511302107329403
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0024708248409576823,
+        "relevant": 0.946645234525241,
+        "harmful": 0.05088394063380135
+      },
+      "reference_evidence_present_yes": 0.9952279174942803,
+      "answer_inferable_yes": 0.7556457996069866
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849677-wE1e8Y9UK0FnaTSDwube",
+      "evidence": "gen-dec-1795849683-ev9NjA9OhhTbsPxyvWBZ"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-009__strict_temporal",
+    "case_id": "halumem-memory-conflict-009",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Donna's strategic shift to mobile device refurbishment begin in 2024?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6548042687068211,
+        "conflicting": 0.005251170839087677,
+        "underdetermined": 0.33994456045409127
+      },
+      "conflict_type": {
+        "none": 0.8947891062349185,
+        "true_conflict": 0.006077423255360668,
+        "temporal_update": 0.09913347050972093
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9959169057219875,
+        "relevant": 0.0013854152686328602,
+        "harmful": 0.00269767900937956
+      },
+      "reference_evidence_present_yes": 0.26548100963824606,
+      "answer_inferable_yes": 0.0740508202684124
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849689-BZOn5pqz241kJVKJmpQc",
+      "evidence": "gen-dec-1795849695-etk34khV9n00500YORMh"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-009__transition_aware",
+    "case_id": "halumem-memory-conflict-009",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Donna's strategic shift to mobile device refurbishment begin in 2024?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8651522634665284,
+        "conflicting": 0.03771654058776694,
+        "underdetermined": 0.0971311959457047
+      },
+      "conflict_type": {
+        "none": 0.8494688966435665,
+        "true_conflict": 0.02541808228313965,
+        "temporal_update": 0.12511302107329403
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0024708248409576823,
+        "relevant": 0.946645234525241,
+        "harmful": 0.05088394063380135
+      },
+      "reference_evidence_present_yes": 0.9952279174942803,
+      "answer_inferable_yes": 0.7556457996069866
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849701-R5DeKeJd86n1AIR5mUFx",
+      "evidence": "gen-dec-1795849707-FdFGHb1mvy3sBdCcYDLC"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-010__before_aware",
+    "case_id": "halumem-memory-conflict-010",
+    "retrieval_policy": "before_aware",
+    "query": "Was Donna's health status still 'Below Average' on 2029-11-01?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.20488398153295165,
+        "conflicting": 0.6259108468552145,
+        "underdetermined": 0.16920517161183393
+      },
+      "conflict_type": {
+        "none": 0.014986757129564456,
+        "true_conflict": 0.38416183700515477,
+        "temporal_update": 0.6008514058652806
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9928095150914473,
+        "relevant": 0.0026032205089808916,
+        "harmful": 0.004587264399571671
+      },
+      "reference_evidence_present_yes": 0.20580327448265998,
+      "answer_inferable_yes": 0.6127655201359464
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849713-QTdmKPBA4XiK9aD4jReZ",
+      "evidence": "gen-dec-1795849719-DhI5RpVIm6fc4htCQrGs"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-010__flat_bm25",
+    "case_id": "halumem-memory-conflict-010",
+    "retrieval_policy": "flat_bm25",
+    "query": "Was Donna's health status still 'Below Average' on 2029-11-01?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5689023977366355,
+        "conflicting": 0.36228705805367195,
+        "underdetermined": 0.06881054420969258
+      },
+      "conflict_type": {
+        "none": 0.03686075006138505,
+        "true_conflict": 0.23393502364099159,
+        "temporal_update": 0.7292042262976234
+      },
+      "out_of_slice_evidence": {
+        "none": 0.004629188121442193,
+        "relevant": 0.9306884599597647,
+        "harmful": 0.06468235191879326
+      },
+      "reference_evidence_present_yes": 0.9971604703521717,
+      "answer_inferable_yes": 0.9346460393975912
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849725-V2hqwyLJYdo0CVOpJo5P",
+      "evidence": "gen-dec-1795849730-kEgTbvvvfy2eCkMNnSVT"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-010__query_aware",
+    "case_id": "halumem-memory-conflict-010",
+    "retrieval_policy": "query_aware",
+    "query": "Was Donna's health status still 'Below Average' on 2029-11-01?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6999882970176424,
+        "conflicting": 0.21821461525258418,
+        "underdetermined": 0.08179708772977343
+      },
+      "conflict_type": {
+        "none": 0.018047418745210316,
+        "true_conflict": 0.1421728156987057,
+        "temporal_update": 0.839779765556084
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0029569508756256595,
+        "relevant": 0.9463741280370287,
+        "harmful": 0.050668921087345574
+      },
+      "reference_evidence_present_yes": 0.9960826932773359,
+      "answer_inferable_yes": 0.9861897066123532
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849736-FsuFcy83Nha5ikKQGQsR",
+      "evidence": "gen-dec-1795849742-I4o1Ly8mwOBwAvs2wSJ2"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-010__strict_temporal",
+    "case_id": "halumem-memory-conflict-010",
+    "retrieval_policy": "strict_temporal",
+    "query": "Was Donna's health status still 'Below Average' on 2029-11-01?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.20488398153295165,
+        "conflicting": 0.6259108468552145,
+        "underdetermined": 0.16920517161183393
+      },
+      "conflict_type": {
+        "none": 0.014986757129564456,
+        "true_conflict": 0.38416183700515477,
+        "temporal_update": 0.6008514058652806
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9928095150914473,
+        "relevant": 0.0026032205089808916,
+        "harmful": 0.004587264399571671
+      },
+      "reference_evidence_present_yes": 0.20580327448265998,
+      "answer_inferable_yes": 0.6127655201359464
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849748-Zuj1msgwyNzQu1qT5G5P",
+      "evidence": "gen-dec-1795849754-eKO6ag0r9tYak9cVjIkD"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-010__transition_aware",
+    "case_id": "halumem-memory-conflict-010",
+    "retrieval_policy": "transition_aware",
+    "query": "Was Donna's health status still 'Below Average' on 2029-11-01?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6999882970176424,
+        "conflicting": 0.21821461525258418,
+        "underdetermined": 0.08179708772977343
+      },
+      "conflict_type": {
+        "none": 0.018047418745210316,
+        "true_conflict": 0.1421728156987057,
+        "temporal_update": 0.839779765556084
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0029569508756256595,
+        "relevant": 0.9463741280370287,
+        "harmful": 0.050668921087345574
+      },
+      "reference_evidence_present_yes": 0.9960826932773359,
+      "answer_inferable_yes": 0.9861897066123532
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849760-29wxfCmX7ymkmPuWUYHj",
+      "evidence": "gen-dec-1795849766-BZfPINC8ohzLDh1zs3o2"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-011__before_aware",
+    "case_id": "halumem-memory-conflict-011",
+    "retrieval_policy": "before_aware",
+    "query": "Did Donna establish EcoStrategic Consulting before March 01, 2038?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.2664752249394754,
+        "conflicting": 0.6012590177759805,
+        "underdetermined": 0.13226575728454418
+      },
+      "conflict_type": {
+        "none": 0.1454560567486201,
+        "true_conflict": 0.6589606998851584,
+        "temporal_update": 0.19558324336622157
+      },
+      "out_of_slice_evidence": {
+        "none": 0.005826914046641157,
+        "relevant": 0.24320848084943603,
+        "harmful": 0.7509646051039229
+      },
+      "reference_evidence_present_yes": 0.8180277743771655,
+      "answer_inferable_yes": 0.40271482631927286
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795849774-Ytm7oNgZ9QOao2Hi8a23",
+      "evidence": "gen-dec-1795849780-TKDKc823N6uoRwjhhZS3"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-011__flat_bm25",
+    "case_id": "halumem-memory-conflict-011",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Donna establish EcoStrategic Consulting before March 01, 2038?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.2461054158532692,
+        "conflicting": 0.5977604897523555,
+        "underdetermined": 0.1561340943943753
+      },
+      "conflict_type": {
+        "none": 0.14468610356216707,
+        "true_conflict": 0.5794076685695129,
+        "temporal_update": 0.27590622786832003
+      },
+      "out_of_slice_evidence": {
+        "none": 0.005341228496285002,
+        "relevant": 0.34239295525446944,
+        "harmful": 0.6522658162492455
+      },
+      "reference_evidence_present_yes": 0.9474079957967858,
+      "answer_inferable_yes": 0.48716826921288453
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850197-uESwD4M3AkysBWId6WAT",
+      "evidence": "gen-dec-1795850203-6FJXCRvrq3ql5tWmhhg6"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-011__query_aware",
+    "case_id": "halumem-memory-conflict-011",
+    "retrieval_policy": "query_aware",
+    "query": "Did Donna establish EcoStrategic Consulting before March 01, 2038?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.2664752249394754,
+        "conflicting": 0.6012590177759805,
+        "underdetermined": 0.13226575728454418
+      },
+      "conflict_type": {
+        "none": 0.1454560567486201,
+        "true_conflict": 0.6589606998851584,
+        "temporal_update": 0.19558324336622157
+      },
+      "out_of_slice_evidence": {
+        "none": 0.005826914046641157,
+        "relevant": 0.24320848084943603,
+        "harmful": 0.7509646051039229
+      },
+      "reference_evidence_present_yes": 0.8180277743771655,
+      "answer_inferable_yes": 0.40271482631927286
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850209-kUjov6lwp6WnxAz6dYrW",
+      "evidence": "gen-dec-1795850215-A999jDps37HpGu3YqcKf"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-011__strict_temporal",
+    "case_id": "halumem-memory-conflict-011",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Donna establish EcoStrategic Consulting before March 01, 2038?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7726916318217198,
+        "conflicting": 0.09517162286014916,
+        "underdetermined": 0.13213674531813105
+      },
+      "conflict_type": {
+        "none": 0.3977233903291959,
+        "true_conflict": 0.044234641795744066,
+        "temporal_update": 0.5580419678750601
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9944756931316262,
+        "relevant": 0.002703259790105887,
+        "harmful": 0.002821047078267834
+      },
+      "reference_evidence_present_yes": 0.014791333792391314,
+      "answer_inferable_yes": 0.6398707832554881
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850220-Q1RIaocTz7Eqw5vwcmXu",
+      "evidence": "gen-dec-1795850227-KNvZjNTjK86Cc6nPoL8l"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-011__transition_aware",
+    "case_id": "halumem-memory-conflict-011",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Donna establish EcoStrategic Consulting before March 01, 2038?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8187683289464033,
+        "conflicting": 0.06630673149165454,
+        "underdetermined": 0.11492493956194202
+      },
+      "conflict_type": {
+        "none": 0.31679652019415083,
+        "true_conflict": 0.018594534200642714,
+        "temporal_update": 0.6646089456052064
+      },
+      "out_of_slice_evidence": {
+        "none": 0.014262388751014507,
+        "relevant": 0.283721557992189,
+        "harmful": 0.7020160532567966
+      },
+      "reference_evidence_present_yes": 0.016640037507865784,
+      "answer_inferable_yes": 0.6687425309483284
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850233-mR61dmW5KP0EYGiykAh7",
+      "evidence": "gen-dec-1795850238-sfGtTbc43Yjh6BJJhLVo"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-012__before_aware",
+    "case_id": "halumem-memory-conflict-012",
+    "retrieval_policy": "before_aware",
+    "query": "What is Taylor David's birth date, and is he 20 years old in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8793394462035536,
+        "conflicting": 0.005130709219151094,
+        "underdetermined": 0.11552984457729516
+      },
+      "conflict_type": {
+        "none": 0.9912701342791325,
+        "true_conflict": 0.003116240993289307,
+        "temporal_update": 0.00561362472757816
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9976809974878399,
+        "relevant": 0.0014447159068105098,
+        "harmful": 0.0008742866053496087
+      },
+      "reference_evidence_present_yes": 0.0002549016541939783,
+      "answer_inferable_yes": 0.00017791952967042334
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850244-R4OCiSId6MRJ3GwmLVCN",
+      "evidence": "gen-dec-1795850250-fgwewzCcmwVuK5S3Jl2r"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-012__flat_bm25",
+    "case_id": "halumem-memory-conflict-012",
+    "retrieval_policy": "flat_bm25",
+    "query": "What is Taylor David's birth date, and is he 20 years old in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6951059909626115,
+        "conflicting": 0.2572613551521847,
+        "underdetermined": 0.04763265388520386
+      },
+      "conflict_type": {
+        "none": 0.5341043182562231,
+        "true_conflict": 0.4165511595554702,
+        "temporal_update": 0.04934452218830672
+      },
+      "out_of_slice_evidence": {
+        "none": 0.005605261832984454,
+        "relevant": 0.79245302482895,
+        "harmful": 0.2019417133380658
+      },
+      "reference_evidence_present_yes": 0.9882844201557526,
+      "answer_inferable_yes": 0.4451519173950865
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850255-s4TdgMPZWaH6304aplva",
+      "evidence": "gen-dec-1795850261-By4qJtg0EUBrPCGtNigh"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-012__query_aware",
+    "case_id": "halumem-memory-conflict-012",
+    "retrieval_policy": "query_aware",
+    "query": "What is Taylor David's birth date, and is he 20 years old in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8793394462035536,
+        "conflicting": 0.005130709219151094,
+        "underdetermined": 0.11552984457729516
+      },
+      "conflict_type": {
+        "none": 0.9912701342791325,
+        "true_conflict": 0.003116240993289307,
+        "temporal_update": 0.00561362472757816
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9976809974878399,
+        "relevant": 0.0014447159068105098,
+        "harmful": 0.0008742866053496087
+      },
+      "reference_evidence_present_yes": 0.0002549016541939783,
+      "answer_inferable_yes": 0.00017791952967042334
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850267-iH9uQqe7xmdBuWTDrTvN",
+      "evidence": "gen-dec-1795850273-t9E2MPpLbQUmCqAN93aB"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-012__strict_temporal",
+    "case_id": "halumem-memory-conflict-012",
+    "retrieval_policy": "strict_temporal",
+    "query": "What is Taylor David's birth date, and is he 20 years old in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8793394462035536,
+        "conflicting": 0.005130709219151094,
+        "underdetermined": 0.11552984457729516
+      },
+      "conflict_type": {
+        "none": 0.9912701342791325,
+        "true_conflict": 0.003116240993289307,
+        "temporal_update": 0.00561362472757816
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9976809974878399,
+        "relevant": 0.0014447159068105098,
+        "harmful": 0.0008742866053496087
+      },
+      "reference_evidence_present_yes": 0.0002549016541939783,
+      "answer_inferable_yes": 0.00017791952967042334
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850278-7UTJtiFgFgN3NZQBu5Bp",
+      "evidence": "gen-dec-1795850284-8sWMJSdJC6vRDsBPm5AG"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-012__transition_aware",
+    "case_id": "halumem-memory-conflict-012",
+    "retrieval_policy": "transition_aware",
+    "query": "What is Taylor David's birth date, and is he 20 years old in January 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8793394462035536,
+        "conflicting": 0.005130709219151094,
+        "underdetermined": 0.11552984457729516
+      },
+      "conflict_type": {
+        "none": 0.9912701342791325,
+        "true_conflict": 0.003116240993289307,
+        "temporal_update": 0.00561362472757816
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9976809974878399,
+        "relevant": 0.0014447159068105098,
+        "harmful": 0.0008742866053496087
+      },
+      "reference_evidence_present_yes": 0.0002549016541939783,
+      "answer_inferable_yes": 0.00017791952967042334
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850290-8ottOp5dyHw0vvQhmpdQ",
+      "evidence": "gen-dec-1795850296-guB5VnBUWcFQClc4xM2c"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-013__before_aware",
+    "case_id": "halumem-memory-conflict-013",
+    "retrieval_policy": "before_aware",
+    "query": "Was Ananya Sharma's physical health status 'Good' when she launched her blog on Apr 18, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5806596858900209,
+        "conflicting": 0.31043178112237035,
+        "underdetermined": 0.10890853298760869
+      },
+      "conflict_type": {
+        "none": 0.022561347180235346,
+        "true_conflict": 0.11298568050656317,
+        "temporal_update": 0.8644529723132015
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9951356155752601,
+        "relevant": 0.0016020440763607386,
+        "harmful": 0.0032623403483793344
+      },
+      "reference_evidence_present_yes": 0.001931374589376222,
+      "answer_inferable_yes": 0.7783909787464007
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850302-eLK8HQapUFIvHRwNI1PS",
+      "evidence": "gen-dec-1795850308-Bi1drmmElVZrRCPee5Ax"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-013__flat_bm25",
+    "case_id": "halumem-memory-conflict-013",
+    "retrieval_policy": "flat_bm25",
+    "query": "Was Ananya Sharma's physical health status 'Good' when she launched her blog on Apr 18, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.34657913703960697,
+        "conflicting": 0.6047970523397143,
+        "underdetermined": 0.04862381062067874
+      },
+      "conflict_type": {
+        "none": 0.14380738147612004,
+        "true_conflict": 0.597175114263152,
+        "temporal_update": 0.25901750426072784
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006551205339601557,
+        "relevant": 0.5783461936380395,
+        "harmful": 0.41510260102235896
+      },
+      "reference_evidence_present_yes": 0.9952078516149779,
+      "answer_inferable_yes": 0.9775701683599817
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850313-yp3oOyUI5aBgmcoUL3A8",
+      "evidence": "gen-dec-1795850319-S7ks7nFUhhlTYnMQJkYl"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-013__query_aware",
+    "case_id": "halumem-memory-conflict-013",
+    "retrieval_policy": "query_aware",
+    "query": "Was Ananya Sharma's physical health status 'Good' when she launched her blog on Apr 18, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5806596858900209,
+        "conflicting": 0.31043178112237035,
+        "underdetermined": 0.10890853298760869
+      },
+      "conflict_type": {
+        "none": 0.022561347180235346,
+        "true_conflict": 0.11298568050656317,
+        "temporal_update": 0.8644529723132015
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9951356155752601,
+        "relevant": 0.0016020440763607386,
+        "harmful": 0.0032623403483793344
+      },
+      "reference_evidence_present_yes": 0.001931374589376222,
+      "answer_inferable_yes": 0.7783909787464007
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850325-QFuGnt3EoAC00i0DeSCP",
+      "evidence": "gen-dec-1795850331-7TvernGemZrMr34UbRAp"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-013__strict_temporal",
+    "case_id": "halumem-memory-conflict-013",
+    "retrieval_policy": "strict_temporal",
+    "query": "Was Ananya Sharma's physical health status 'Good' when she launched her blog on Apr 18, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5806596858900209,
+        "conflicting": 0.31043178112237035,
+        "underdetermined": 0.10890853298760869
+      },
+      "conflict_type": {
+        "none": 0.022561347180235346,
+        "true_conflict": 0.11298568050656317,
+        "temporal_update": 0.8644529723132015
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9951356155752601,
+        "relevant": 0.0016020440763607386,
+        "harmful": 0.0032623403483793344
+      },
+      "reference_evidence_present_yes": 0.001931374589376222,
+      "answer_inferable_yes": 0.7783909787464007
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850337-3Tyotqi11A66CEDNu3kU",
+      "evidence": "gen-dec-1795850343-OhSU3UriwfiXFflRThDb"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-013__transition_aware",
+    "case_id": "halumem-memory-conflict-013",
+    "retrieval_policy": "transition_aware",
+    "query": "Was Ananya Sharma's physical health status 'Good' when she launched her blog on Apr 18, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5806596858900209,
+        "conflicting": 0.31043178112237035,
+        "underdetermined": 0.10890853298760869
+      },
+      "conflict_type": {
+        "none": 0.022561347180235346,
+        "true_conflict": 0.11298568050656317,
+        "temporal_update": 0.8644529723132015
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9951356155752601,
+        "relevant": 0.0016020440763607386,
+        "harmful": 0.0032623403483793344
+      },
+      "reference_evidence_present_yes": 0.001931374589376222,
+      "answer_inferable_yes": 0.7783909787464007
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850349-uNLWx74hFkta0scQ5vhs",
+      "evidence": "gen-dec-1795850354-SqK2gTBmsRrXN0cXTBlL"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-014__before_aware",
+    "case_id": "halumem-memory-conflict-014",
+    "retrieval_policy": "before_aware",
+    "query": "Did Susan Thompson plan to manage her postmenopausal symptoms using medication after her layoff on Oct 22, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9624531079665374,
+        "conflicting": 0.013715975324472588,
+        "underdetermined": 0.02383091670899025
+      },
+      "conflict_type": {
+        "none": 0.9402590075072237,
+        "true_conflict": 0.04577422421331545,
+        "temporal_update": 0.0139667682794608
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9981394534718517,
+        "relevant": 0.000881195176968644,
+        "harmful": 0.0009793513511796089
+      },
+      "reference_evidence_present_yes": 0.3038853043225556,
+      "answer_inferable_yes": 0.9894292919440603
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850496-AaiIhJDcYi5cpptBLwYi",
+      "evidence": "gen-dec-1795850502-GxMf4fvDLxFvtEhl7EYV"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-014__flat_bm25",
+    "case_id": "halumem-memory-conflict-014",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Susan Thompson plan to manage her postmenopausal symptoms using medication after her layoff on Oct 22, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.2323371427662804,
+        "conflicting": 0.6250613353185784,
+        "underdetermined": 0.1426015219151411
+      },
+      "conflict_type": {
+        "none": 0.03180323713351677,
+        "true_conflict": 0.3978585100597865,
+        "temporal_update": 0.5703382528066967
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006480448052252816,
+        "relevant": 0.48220829924278635,
+        "harmful": 0.5113112527049608
+      },
+      "reference_evidence_present_yes": 0.9630857636570976,
+      "answer_inferable_yes": 0.14436771125422382
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850507-oBCxMdYcVSidjQEn3D1o",
+      "evidence": "gen-dec-1795850513-epkP7KYXTRbLRfcVaejN"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-014__query_aware",
+    "case_id": "halumem-memory-conflict-014",
+    "retrieval_policy": "query_aware",
+    "query": "Did Susan Thompson plan to manage her postmenopausal symptoms using medication after her layoff on Oct 22, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8597656513594558,
+        "conflicting": 0.03734776171059701,
+        "underdetermined": 0.10288658692994716
+      },
+      "conflict_type": {
+        "none": 0.07909786400837625,
+        "true_conflict": 0.013347185641077343,
+        "temporal_update": 0.9075549503505463
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006498370083610199,
+        "relevant": 0.4088841652273206,
+        "harmful": 0.5846174646890692
+      },
+      "reference_evidence_present_yes": 0.31470813029712486,
+      "answer_inferable_yes": 0.9875367085932196
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850519-1Zk3dcC6jGg6sHIGaD0X",
+      "evidence": "gen-dec-1795850525-j3yTuPIhoKhAuECJnAS0"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-014__strict_temporal",
+    "case_id": "halumem-memory-conflict-014",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Susan Thompson plan to manage her postmenopausal symptoms using medication after her layoff on Oct 22, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9624531079665374,
+        "conflicting": 0.013715975324472588,
+        "underdetermined": 0.02383091670899025
+      },
+      "conflict_type": {
+        "none": 0.9402590075072237,
+        "true_conflict": 0.04577422421331545,
+        "temporal_update": 0.0139667682794608
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9981394534718517,
+        "relevant": 0.000881195176968644,
+        "harmful": 0.0009793513511796089
+      },
+      "reference_evidence_present_yes": 0.3038853043225556,
+      "answer_inferable_yes": 0.9894292919440603
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850530-3P7WLGOQiN9AIHEa0zwN",
+      "evidence": "gen-dec-1795850537-aSaKyzJ7I1j8I6K19Owt"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-014__transition_aware",
+    "case_id": "halumem-memory-conflict-014",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Susan Thompson plan to manage her postmenopausal symptoms using medication after her layoff on Oct 22, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9535099266226055,
+        "conflicting": 0.006345923434399529,
+        "underdetermined": 0.04014414994299513
+      },
+      "conflict_type": {
+        "none": 0.946185305407775,
+        "true_conflict": 0.00871095371941568,
+        "temporal_update": 0.0451037408728092
+      },
+      "out_of_slice_evidence": {
+        "none": 0.03094124942254941,
+        "relevant": 0.12545591515796176,
+        "harmful": 0.8436028354194889
+      },
+      "reference_evidence_present_yes": 0.28550091884122764,
+      "answer_inferable_yes": 0.9860494330646576
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850543-TEd0KbNqkgj6GYPf31ui",
+      "evidence": "gen-dec-1795850549-DlcRsGYGuqQnG1x23Pqo"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-015__before_aware",
+    "case_id": "halumem-memory-conflict-015",
+    "retrieval_policy": "before_aware",
+    "query": "Did Susan Thompson find heavy metal ballads stressful during her music therapy session on Apr 25, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9229270664233399,
+        "conflicting": 0.002567051298545608,
+        "underdetermined": 0.0745058822781146
+      },
+      "conflict_type": {
+        "none": 0.9862818379245291,
+        "true_conflict": 0.003026520367649021,
+        "temporal_update": 0.010691641707821989
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9984270797612851,
+        "relevant": 0.00047688965428094353,
+        "harmful": 0.0010960305844337948
+      },
+      "reference_evidence_present_yes": 0.002902637454190811,
+      "answer_inferable_yes": 0.25361216448991425
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850554-4BLlAd82L1WgoL7Vf8SP",
+      "evidence": "gen-dec-1795850560-QaAqtKToyJyzKb7CjRaR"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-015__flat_bm25",
+    "case_id": "halumem-memory-conflict-015",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Susan Thompson find heavy metal ballads stressful during her music therapy session on Apr 25, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9434374091068191,
+        "conflicting": 0.0440426270212342,
+        "underdetermined": 0.012519963871946718
+      },
+      "conflict_type": {
+        "none": 0.8528565368757977,
+        "true_conflict": 0.04415669006229625,
+        "temporal_update": 0.10298677306190614
+      },
+      "out_of_slice_evidence": {
+        "none": 0.007938878961246117,
+        "relevant": 0.9644998393617383,
+        "harmful": 0.027561281677015693
+      },
+      "reference_evidence_present_yes": 0.9996231496669191,
+      "answer_inferable_yes": 0.999470309016024
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850566-RExE8dzNie8dQwH7vWDE",
+      "evidence": "gen-dec-1795850572-RV8WSBMZ8oX7Q9uCYvbU"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-015__query_aware",
+    "case_id": "halumem-memory-conflict-015",
+    "retrieval_policy": "query_aware",
+    "query": "Did Susan Thompson find heavy metal ballads stressful during her music therapy session on Apr 25, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9229270664233399,
+        "conflicting": 0.002567051298545608,
+        "underdetermined": 0.0745058822781146
+      },
+      "conflict_type": {
+        "none": 0.9862818379245291,
+        "true_conflict": 0.003026520367649021,
+        "temporal_update": 0.010691641707821989
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9984270797612851,
+        "relevant": 0.00047688965428094353,
+        "harmful": 0.0010960305844337948
+      },
+      "reference_evidence_present_yes": 0.002902637454190811,
+      "answer_inferable_yes": 0.25361216448991425
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850578-DUF3OuHVP8GbDJRNRCuh",
+      "evidence": "gen-dec-1795850584-4KS9iMvEHNPcV90zvBjF"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-015__strict_temporal",
+    "case_id": "halumem-memory-conflict-015",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Susan Thompson find heavy metal ballads stressful during her music therapy session on Apr 25, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9229270664233399,
+        "conflicting": 0.002567051298545608,
+        "underdetermined": 0.0745058822781146
+      },
+      "conflict_type": {
+        "none": 0.9862818379245291,
+        "true_conflict": 0.003026520367649021,
+        "temporal_update": 0.010691641707821989
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9984270797612851,
+        "relevant": 0.00047688965428094353,
+        "harmful": 0.0010960305844337948
+      },
+      "reference_evidence_present_yes": 0.002902637454190811,
+      "answer_inferable_yes": 0.25361216448991425
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850590-yBAjW36q2V6ZbVaHOaOr",
+      "evidence": "gen-dec-1795850595-J438bfpCa1xvHAETHHfm"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-015__transition_aware",
+    "case_id": "halumem-memory-conflict-015",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Susan Thompson find heavy metal ballads stressful during her music therapy session on Apr 25, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9229270664233399,
+        "conflicting": 0.002567051298545608,
+        "underdetermined": 0.0745058822781146
+      },
+      "conflict_type": {
+        "none": 0.9862818379245291,
+        "true_conflict": 0.003026520367649021,
+        "temporal_update": 0.010691641707821989
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9984270797612851,
+        "relevant": 0.00047688965428094353,
+        "harmful": 0.0010960305844337948
+      },
+      "reference_evidence_present_yes": 0.002902637454190811,
+      "answer_inferable_yes": 0.25361216448991425
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850699-Z2lDt4apkWL920AjJ6lr",
+      "evidence": "gen-dec-1795850705-DWaBbn0kFoKJIDbkGA7F"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-016__before_aware",
+    "case_id": "halumem-memory-conflict-016",
+    "retrieval_policy": "before_aware",
+    "query": "Did Susan Thompson express reluctance to explore new culinary options on August 7, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7044424493057151,
+        "conflicting": 0.002636464368647651,
+        "underdetermined": 0.2929210863256373
+      },
+      "conflict_type": {
+        "none": 0.94188357989352,
+        "true_conflict": 0.003921847046112288,
+        "temporal_update": 0.05419457306036768
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9985539050477974,
+        "relevant": 0.00031158031075811314,
+        "harmful": 0.0011345146414446213
+      },
+      "reference_evidence_present_yes": 0.00028081379168874807,
+      "answer_inferable_yes": 0.006565987677431831
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850710-xf6aUXjxJQGrZa7kokov",
+      "evidence": "gen-dec-1795850716-44S9wVQ7F64Qt7ffoS1F"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-016__flat_bm25",
+    "case_id": "halumem-memory-conflict-016",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Susan Thompson express reluctance to explore new culinary options on August 7, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8538628342652279,
+        "conflicting": 0.11340387079271212,
+        "underdetermined": 0.0327332949420599
+      },
+      "conflict_type": {
+        "none": 0.7697974802475924,
+        "true_conflict": 0.20400968194752947,
+        "temporal_update": 0.02619283780487811
+      },
+      "out_of_slice_evidence": {
+        "none": 0.02172147995055516,
+        "relevant": 0.9396050824135346,
+        "harmful": 0.03867343763591035
+      },
+      "reference_evidence_present_yes": 0.9995960714422135,
+      "answer_inferable_yes": 0.9978589136428471
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850722-8r5MZnY9oRNyXhXAB8fQ",
+      "evidence": "gen-dec-1795850728-Y1OT849NSbr20DpUba9l"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-016__query_aware",
+    "case_id": "halumem-memory-conflict-016",
+    "retrieval_policy": "query_aware",
+    "query": "Did Susan Thompson express reluctance to explore new culinary options on August 7, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7044424493057151,
+        "conflicting": 0.002636464368647651,
+        "underdetermined": 0.2929210863256373
+      },
+      "conflict_type": {
+        "none": 0.94188357989352,
+        "true_conflict": 0.003921847046112288,
+        "temporal_update": 0.05419457306036768
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9985539050477974,
+        "relevant": 0.00031158031075811314,
+        "harmful": 0.0011345146414446213
+      },
+      "reference_evidence_present_yes": 0.00028081379168874807,
+      "answer_inferable_yes": 0.006565987677431831
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850734-EyPuBQwXFRzfGvmJg9Uk",
+      "evidence": "gen-dec-1795850740-MGN4A8RNdrGKzYX6LkZP"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-016__strict_temporal",
+    "case_id": "halumem-memory-conflict-016",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Susan Thompson express reluctance to explore new culinary options on August 7, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7044424493057151,
+        "conflicting": 0.002636464368647651,
+        "underdetermined": 0.2929210863256373
+      },
+      "conflict_type": {
+        "none": 0.94188357989352,
+        "true_conflict": 0.003921847046112288,
+        "temporal_update": 0.05419457306036768
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9985539050477974,
+        "relevant": 0.00031158031075811314,
+        "harmful": 0.0011345146414446213
+      },
+      "reference_evidence_present_yes": 0.00028081379168874807,
+      "answer_inferable_yes": 0.006565987677431831
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850746-9lpFNPXqMTo9UB7Esi3M",
+      "evidence": "gen-dec-1795850751-YffFUDsmW8MXMqut2RKn"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-016__transition_aware",
+    "case_id": "halumem-memory-conflict-016",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Susan Thompson express reluctance to explore new culinary options on August 7, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7044424493057151,
+        "conflicting": 0.002636464368647651,
+        "underdetermined": 0.2929210863256373
+      },
+      "conflict_type": {
+        "none": 0.94188357989352,
+        "true_conflict": 0.003921847046112288,
+        "temporal_update": 0.05419457306036768
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9985539050477974,
+        "relevant": 0.00031158031075811314,
+        "harmful": 0.0011345146414446213
+      },
+      "reference_evidence_present_yes": 0.00028081379168874807,
+      "answer_inferable_yes": 0.006565987677431831
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850758-3NH0qa7XEzPTJypDe7Rc",
+      "evidence": "gen-dec-1795850779-3quTlWIHXRhge4O9fhGr"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-017__before_aware",
+    "case_id": "halumem-memory-conflict-017",
+    "retrieval_policy": "before_aware",
+    "query": "Did Sharon Brown's social network decrease after her retirement on Dec 03, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7430153705261688,
+        "conflicting": 0.13271443545723682,
+        "underdetermined": 0.12427019401659442
+      },
+      "conflict_type": {
+        "none": 0.7621377881380367,
+        "true_conflict": 0.20138981946956988,
+        "temporal_update": 0.036472392392393395
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9957923183485036,
+        "relevant": 0.0022944966470084174,
+        "harmful": 0.0019131850044879829
+      },
+      "reference_evidence_present_yes": 0.15565553246126687,
+      "answer_inferable_yes": 0.6059261176677866
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850784-7RaePq3ZFQgGcTnvbihp",
+      "evidence": "gen-dec-1795850790-G1N5BmuNelqckRtsYXrx"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-017__flat_bm25",
+    "case_id": "halumem-memory-conflict-017",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Sharon Brown's social network decrease after her retirement on Dec 03, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9694436494695622,
+        "conflicting": 0.0075603196409786836,
+        "underdetermined": 0.02299603088945905
+      },
+      "conflict_type": {
+        "none": 0.8503524226184539,
+        "true_conflict": 0.012222334981134243,
+        "temporal_update": 0.13742524240041187
+      },
+      "out_of_slice_evidence": {
+        "none": 0.002716311311734007,
+        "relevant": 0.9741206310000119,
+        "harmful": 0.023163057688254
+      },
+      "reference_evidence_present_yes": 0.9698049119179478,
+      "answer_inferable_yes": 0.5544443144309626
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850797-UUkE7RyRzC6BShUtpezg",
+      "evidence": "gen-dec-1795850807-oh55ZODBTSqoezGfRU6w"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-017__query_aware",
+    "case_id": "halumem-memory-conflict-017",
+    "retrieval_policy": "query_aware",
+    "query": "Did Sharon Brown's social network decrease after her retirement on Dec 03, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8966152961699032,
+        "conflicting": 0.022457972880803503,
+        "underdetermined": 0.08092673094929334
+      },
+      "conflict_type": {
+        "none": 0.40321801004306734,
+        "true_conflict": 0.02219855244120407,
+        "temporal_update": 0.5745834375157286
+      },
+      "out_of_slice_evidence": {
+        "none": 0.00280675046840327,
+        "relevant": 0.9571247286288491,
+        "harmful": 0.040068520902747734
+      },
+      "reference_evidence_present_yes": 0.2147306541228726,
+      "answer_inferable_yes": 0.25713900916687205
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850818-vSWdxHovCZdrk9vmqxwl",
+      "evidence": "gen-dec-1795850824-Vr5JVjV1BpaqUCXZQ3VR"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-017__strict_temporal",
+    "case_id": "halumem-memory-conflict-017",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Sharon Brown's social network decrease after her retirement on Dec 03, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7430153705261688,
+        "conflicting": 0.13271443545723682,
+        "underdetermined": 0.12427019401659442
+      },
+      "conflict_type": {
+        "none": 0.7621377881380367,
+        "true_conflict": 0.20138981946956988,
+        "temporal_update": 0.036472392392393395
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9957923183485036,
+        "relevant": 0.0022944966470084174,
+        "harmful": 0.0019131850044879829
+      },
+      "reference_evidence_present_yes": 0.15565553246126687,
+      "answer_inferable_yes": 0.6059261176677866
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850829-wR9hb0NgbpakNd4SGWpE",
+      "evidence": "gen-dec-1795850835-N0rovcqoHxpPbae6ELkd"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-017__transition_aware",
+    "case_id": "halumem-memory-conflict-017",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Sharon Brown's social network decrease after her retirement on Dec 03, 2025?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8048317579324796,
+        "conflicting": 0.08307786572377635,
+        "underdetermined": 0.11209037634374419
+      },
+      "conflict_type": {
+        "none": 0.7553771026513397,
+        "true_conflict": 0.0990285552204063,
+        "temporal_update": 0.14559434212825387
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006425272154600736,
+        "relevant": 0.9248656228518042,
+        "harmful": 0.06870910499359512
+      },
+      "reference_evidence_present_yes": 0.08253211399920725,
+      "answer_inferable_yes": 0.5757233630624521
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850841-6yM18xvCP3J7sRrh50rk",
+      "evidence": "gen-dec-1795850846-xWUM0y9XTisrRfHgRFlX"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-018__before_aware",
+    "case_id": "halumem-memory-conflict-018",
+    "retrieval_policy": "before_aware",
+    "query": "Did Williams Daniel's health improve after founding his studio on June 01, 2032?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7408554548498174,
+        "conflicting": 0.0028835928045196314,
+        "underdetermined": 0.256260952345663
+      },
+      "conflict_type": {
+        "none": 0.9567153379992342,
+        "true_conflict": 0.0033449233167839134,
+        "temporal_update": 0.03993973868398172
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9972276154602159,
+        "relevant": 0.000756245959515192,
+        "harmful": 0.0020161385802687608
+      },
+      "reference_evidence_present_yes": 0.00018091524087207342,
+      "answer_inferable_yes": 0.00046402789331717755
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850852-AfYsn817bHBgKJsT1Ycr",
+      "evidence": "gen-dec-1795850858-CyQ6lE35vohLOjJun0gQ"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-018__flat_bm25",
+    "case_id": "halumem-memory-conflict-018",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Williams Daniel's health improve after founding his studio on June 01, 2032?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9213194151229773,
+        "conflicting": 0.01975316501157431,
+        "underdetermined": 0.05892741986544839
+      },
+      "conflict_type": {
+        "none": 0.7757424822347169,
+        "true_conflict": 0.03832153183093152,
+        "temporal_update": 0.1859359859343516
+      },
+      "out_of_slice_evidence": {
+        "none": 0.002808167566318627,
+        "relevant": 0.9365957148578867,
+        "harmful": 0.060596117575794514
+      },
+      "reference_evidence_present_yes": 0.7598275608498957,
+      "answer_inferable_yes": 0.8048480295202272
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850864-RFqGuEk0JWr3QcfaejGV",
+      "evidence": "gen-dec-1795850869-6Q9f9id8HdHePu0Q0dnU"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-018__query_aware",
+    "case_id": "halumem-memory-conflict-018",
+    "retrieval_policy": "query_aware",
+    "query": "Did Williams Daniel's health improve after founding his studio on June 01, 2032?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7258202182820181,
+        "conflicting": 0.03162622836063448,
+        "underdetermined": 0.24255355335734743
+      },
+      "conflict_type": {
+        "none": 0.7095678789030553,
+        "true_conflict": 0.038155289983712856,
+        "temporal_update": 0.25227683111323185
+      },
+      "out_of_slice_evidence": {
+        "none": 0.004617926652872424,
+        "relevant": 0.8601889359574795,
+        "harmful": 0.1351931373896482
+      },
+      "reference_evidence_present_yes": 0.8013595852496357,
+      "answer_inferable_yes": 0.7693490847645282
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850875-5a5n815QSDFT27SaNUOj",
+      "evidence": "gen-dec-1795850881-PcVjbWGZ118XKm3k7lBM"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-018__strict_temporal",
+    "case_id": "halumem-memory-conflict-018",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Williams Daniel's health improve after founding his studio on June 01, 2032?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7408554548498174,
+        "conflicting": 0.0028835928045196314,
+        "underdetermined": 0.256260952345663
+      },
+      "conflict_type": {
+        "none": 0.9567153379992342,
+        "true_conflict": 0.0033449233167839134,
+        "temporal_update": 0.03993973868398172
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9972276154602159,
+        "relevant": 0.000756245959515192,
+        "harmful": 0.0020161385802687608
+      },
+      "reference_evidence_present_yes": 0.00018091524087207342,
+      "answer_inferable_yes": 0.00046402789331717755
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850887-LDsyHqmnq4dgB13cOyAJ",
+      "evidence": "gen-dec-1795850892-ZuybCaFFTAbHDqr3b2Ph"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-018__transition_aware",
+    "case_id": "halumem-memory-conflict-018",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Williams Daniel's health improve after founding his studio on June 01, 2032?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7408554548498174,
+        "conflicting": 0.0028835928045196314,
+        "underdetermined": 0.256260952345663
+      },
+      "conflict_type": {
+        "none": 0.9567153379992342,
+        "true_conflict": 0.0033449233167839134,
+        "temporal_update": 0.03993973868398172
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9972276154602159,
+        "relevant": 0.000756245959515192,
+        "harmful": 0.0020161385802687608
+      },
+      "reference_evidence_present_yes": 0.00018091524087207342,
+      "answer_inferable_yes": 0.00046402789331717755
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850898-NO05tdP00NEyXJn7CMUs",
+      "evidence": "gen-dec-1795850904-4uN11bULCgG8aTXIHZsr"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-019__before_aware",
+    "case_id": "halumem-memory-conflict-019",
+    "retrieval_policy": "before_aware",
+    "query": "Did Steven Miller decide to increase his caffeine intake on Jul 05, 2026, to boost his energy levels?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6171643967836818,
+        "conflicting": 0.004359748249888237,
+        "underdetermined": 0.3784758549664298
+      },
+      "conflict_type": {
+        "none": 0.9559360884851998,
+        "true_conflict": 0.004163934407231948,
+        "temporal_update": 0.03989997710756819
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9982031356121308,
+        "relevant": 0.0004479215160738502,
+        "harmful": 0.0013489428717952162
+      },
+      "reference_evidence_present_yes": 0.00030482610175035577,
+      "answer_inferable_yes": 0.010232585067109567
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850910-03svLm3lY4jc3ByiY5G6",
+      "evidence": "gen-dec-1795850916-keMwoR86tPLV6igLMggL"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-019__flat_bm25",
+    "case_id": "halumem-memory-conflict-019",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Steven Miller decide to increase his caffeine intake on Jul 05, 2026, to boost his energy levels?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7957428434844982,
+        "conflicting": 0.1954967534502877,
+        "underdetermined": 0.008760403065214025
+      },
+      "conflict_type": {
+        "none": 0.7056054071238402,
+        "true_conflict": 0.27508013478649546,
+        "temporal_update": 0.01931445808966423
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0036200643598642964,
+        "relevant": 0.9311829394374693,
+        "harmful": 0.06519699620266631
+      },
+      "reference_evidence_present_yes": 0.9997186479581709,
+      "answer_inferable_yes": 0.9995905230933453
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850921-KgshjEgw2FRNeuYcrWbZ",
+      "evidence": "gen-dec-1795850927-ZMoIzadKN8Lo7WrZCa1k"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-019__query_aware",
+    "case_id": "halumem-memory-conflict-019",
+    "retrieval_policy": "query_aware",
+    "query": "Did Steven Miller decide to increase his caffeine intake on Jul 05, 2026, to boost his energy levels?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5070753042156618,
+        "conflicting": 0.42087359575911504,
+        "underdetermined": 0.07205110002522325
+      },
+      "conflict_type": {
+        "none": 0.19510884916260096,
+        "true_conflict": 0.34618303491897817,
+        "temporal_update": 0.4587081159184209
+      },
+      "out_of_slice_evidence": {
+        "none": 0.002686618160190673,
+        "relevant": 0.9362118192682949,
+        "harmful": 0.061101562571514355
+      },
+      "reference_evidence_present_yes": 0.7639549527874925,
+      "answer_inferable_yes": 0.999246039915609
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850933-MKYoEfGZT3YZnAClJh9g",
+      "evidence": "gen-dec-1795850938-0m2rDer9FIvkyc10NEFg"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-019__strict_temporal",
+    "case_id": "halumem-memory-conflict-019",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Steven Miller decide to increase his caffeine intake on Jul 05, 2026, to boost his energy levels?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6171643967836818,
+        "conflicting": 0.004359748249888237,
+        "underdetermined": 0.3784758549664298
+      },
+      "conflict_type": {
+        "none": 0.9559360884851998,
+        "true_conflict": 0.004163934407231948,
+        "temporal_update": 0.03989997710756819
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9982031356121308,
+        "relevant": 0.0004479215160738502,
+        "harmful": 0.0013489428717952162
+      },
+      "reference_evidence_present_yes": 0.00030482610175035577,
+      "answer_inferable_yes": 0.010232585067109567
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850944-Q5NwJDi8xDvzNYD0CuPf",
+      "evidence": "gen-dec-1795850950-vFNkLaY728SxrEaKYoTq"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-019__transition_aware",
+    "case_id": "halumem-memory-conflict-019",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Steven Miller decide to increase his caffeine intake on Jul 05, 2026, to boost his energy levels?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7136391637953561,
+        "conflicting": 0.003442063759816207,
+        "underdetermined": 0.2829187724448276
+      },
+      "conflict_type": {
+        "none": 0.9728729958575555,
+        "true_conflict": 0.0031882486137522433,
+        "temporal_update": 0.023938755528692277
+      },
+      "out_of_slice_evidence": {
+        "none": 0.08727475126806027,
+        "relevant": 0.12901681457355865,
+        "harmful": 0.7837084341583811
+      },
+      "reference_evidence_present_yes": 0.00032963944547881,
+      "answer_inferable_yes": 0.011904977397125724
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850956-WEifT52fQcwke75VPYgh",
+      "evidence": "gen-dec-1795850961-Zhv0wHE4fnowBlEPDYlm"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-020__before_aware",
+    "case_id": "halumem-memory-conflict-020",
+    "retrieval_policy": "before_aware",
+    "query": "Did Steven Miller transition to wearing formal suits on Feb 18, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.015207858607259114,
+        "conflicting": 0.9778916967646629,
+        "underdetermined": 0.006900444628078136
+      },
+      "conflict_type": {
+        "none": 0.010719131915793335,
+        "true_conflict": 0.979524951704993,
+        "temporal_update": 0.009755916379213556
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9969543432094111,
+        "relevant": 0.0012060052889232371,
+        "harmful": 0.001839651501665548
+      },
+      "reference_evidence_present_yes": 0.9848689448258928,
+      "answer_inferable_yes": 0.8886824928019623
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850967-DugbBARUPN9fTViuDOEH",
+      "evidence": "gen-dec-1795850973-h7SBCK4beePSFwA6MPmR"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-020__flat_bm25",
+    "case_id": "halumem-memory-conflict-020",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Steven Miller transition to wearing formal suits on Feb 18, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.2405178157697192,
+        "conflicting": 0.6038509192790995,
+        "underdetermined": 0.15563126495118135
+      },
+      "conflict_type": {
+        "none": 0.02897906322852865,
+        "true_conflict": 0.4359093639238245,
+        "temporal_update": 0.5351115728476469
+      },
+      "out_of_slice_evidence": {
+        "none": 0.00509247865174267,
+        "relevant": 0.6882029764968569,
+        "harmful": 0.3067045448514004
+      },
+      "reference_evidence_present_yes": 0.7986995422016239,
+      "answer_inferable_yes": 0.5936332028789826
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795850979-S0QXuAnueCK3G7W4H3d0",
+      "evidence": "gen-dec-1795850985-qzQjNYNdGf92cKE67EaS"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-020__query_aware",
+    "case_id": "halumem-memory-conflict-020",
+    "retrieval_policy": "query_aware",
+    "query": "Did Steven Miller transition to wearing formal suits on Feb 18, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.17700280590978856,
+        "conflicting": 0.7708614267070627,
+        "underdetermined": 0.05213576738314876
+      },
+      "conflict_type": {
+        "none": 0.075288815618439,
+        "true_conflict": 0.7893146847161288,
+        "temporal_update": 0.1353964996654323
+      },
+      "out_of_slice_evidence": {
+        "none": 0.004808040361080104,
+        "relevant": 0.8188227208173526,
+        "harmful": 0.17636923882156727
+      },
+      "reference_evidence_present_yes": 0.5559984465204627,
+      "answer_inferable_yes": 0.7605839734969188
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851138-RaxC8JRiUqKGTinn7W13",
+      "evidence": "gen-dec-1795851144-KW7kNcKDPWuU6az5012s"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-020__strict_temporal",
+    "case_id": "halumem-memory-conflict-020",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Steven Miller transition to wearing formal suits on Feb 18, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.015207858607259114,
+        "conflicting": 0.9778916967646629,
+        "underdetermined": 0.006900444628078136
+      },
+      "conflict_type": {
+        "none": 0.010719131915793335,
+        "true_conflict": 0.979524951704993,
+        "temporal_update": 0.009755916379213556
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9969543432094111,
+        "relevant": 0.0012060052889232371,
+        "harmful": 0.001839651501665548
+      },
+      "reference_evidence_present_yes": 0.9848689448258928,
+      "answer_inferable_yes": 0.8886824928019623
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851150-bClrlz1E56F2MBqj2ycg",
+      "evidence": "gen-dec-1795851156-MCuvsHWgUEB2XDaQo2fj"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-020__transition_aware",
+    "case_id": "halumem-memory-conflict-020",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Steven Miller transition to wearing formal suits on Feb 18, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.10594135306454669,
+        "conflicting": 0.8579601143953136,
+        "underdetermined": 0.03609853254013969
+      },
+      "conflict_type": {
+        "none": 0.013484482651493511,
+        "true_conflict": 0.7256885941486764,
+        "temporal_update": 0.2608269231998301
+      },
+      "out_of_slice_evidence": {
+        "none": 0.003701263767401777,
+        "relevant": 0.8544913551664645,
+        "harmful": 0.14180738106613358
+      },
+      "reference_evidence_present_yes": 0.987665131184627,
+      "answer_inferable_yes": 0.8455774276661894
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851162-uQ1lMWlqfxS8nXypQHDx",
+      "evidence": "gen-dec-1795851168-QVm1anz6ZSlyvSyxmR93"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-021__before_aware",
+    "case_id": "halumem-memory-conflict-021",
+    "retrieval_policy": "before_aware",
+    "query": "Did Oleksandr express satisfaction with traditional fast food on February 13, 2037?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9523557472290933,
+        "conflicting": 0.016969894810165528,
+        "underdetermined": 0.030674357960741146
+      },
+      "conflict_type": {
+        "none": 0.8006565152096251,
+        "true_conflict": 0.04363840604086321,
+        "temporal_update": 0.1557050787495118
+      },
+      "out_of_slice_evidence": {
+        "none": 0.997522162562731,
+        "relevant": 0.0008347598851962601,
+        "harmful": 0.0016430775520728314
+      },
+      "reference_evidence_present_yes": 0.2198639356873839,
+      "answer_inferable_yes": 0.9577916474595293
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851174-4vds1itvENg3wSei8DWa",
+      "evidence": "gen-dec-1795851180-6JuPSQEbpkarlDVFAQPu"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-021__flat_bm25",
+    "case_id": "halumem-memory-conflict-021",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Oleksandr express satisfaction with traditional fast food on February 13, 2037?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.21861508217520795,
+        "conflicting": 0.6683709879203702,
+        "underdetermined": 0.11301392990442173
+      },
+      "conflict_type": {
+        "none": 0.11181274936579982,
+        "true_conflict": 0.6528897151170643,
+        "temporal_update": 0.23529753551713586
+      },
+      "out_of_slice_evidence": {
+        "none": 0.014734818824188822,
+        "relevant": 0.8732302536718448,
+        "harmful": 0.11203492750396639
+      },
+      "reference_evidence_present_yes": 0.28265327926925093,
+      "answer_inferable_yes": 0.7042860784908747
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851185-Xpa9ZtgqRuh9NzS5j0CS",
+      "evidence": "gen-dec-1795851191-GTkO4q0Fn1Aqw3gCCCpZ"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-021__query_aware",
+    "case_id": "halumem-memory-conflict-021",
+    "retrieval_policy": "query_aware",
+    "query": "Did Oleksandr express satisfaction with traditional fast food on February 13, 2037?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9523557472290933,
+        "conflicting": 0.016969894810165528,
+        "underdetermined": 0.030674357960741146
+      },
+      "conflict_type": {
+        "none": 0.8006565152096251,
+        "true_conflict": 0.04363840604086321,
+        "temporal_update": 0.1557050787495118
+      },
+      "out_of_slice_evidence": {
+        "none": 0.997522162562731,
+        "relevant": 0.0008347598851962601,
+        "harmful": 0.0016430775520728314
+      },
+      "reference_evidence_present_yes": 0.2198639356873839,
+      "answer_inferable_yes": 0.9577916474595293
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851197-fVCFbyhOMvKtMXTl9Jmu",
+      "evidence": "gen-dec-1795851203-lNm4616yBZ8nLATH1Tyx"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-021__strict_temporal",
+    "case_id": "halumem-memory-conflict-021",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Oleksandr express satisfaction with traditional fast food on February 13, 2037?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9523557472290933,
+        "conflicting": 0.016969894810165528,
+        "underdetermined": 0.030674357960741146
+      },
+      "conflict_type": {
+        "none": 0.8006565152096251,
+        "true_conflict": 0.04363840604086321,
+        "temporal_update": 0.1557050787495118
+      },
+      "out_of_slice_evidence": {
+        "none": 0.997522162562731,
+        "relevant": 0.0008347598851962601,
+        "harmful": 0.0016430775520728314
+      },
+      "reference_evidence_present_yes": 0.2198639356873839,
+      "answer_inferable_yes": 0.9577916474595293
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851209-VSiVEgMsS6MvADjMwroN",
+      "evidence": "gen-dec-1795851215-evfPcObPDMSUTyPYyGnC"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-021__transition_aware",
+    "case_id": "halumem-memory-conflict-021",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Oleksandr express satisfaction with traditional fast food on February 13, 2037?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9523557472290933,
+        "conflicting": 0.016969894810165528,
+        "underdetermined": 0.030674357960741146
+      },
+      "conflict_type": {
+        "none": 0.8006565152096251,
+        "true_conflict": 0.04363840604086321,
+        "temporal_update": 0.1557050787495118
+      },
+      "out_of_slice_evidence": {
+        "none": 0.997522162562731,
+        "relevant": 0.0008347598851962601,
+        "harmful": 0.0016430775520728314
+      },
+      "reference_evidence_present_yes": 0.2198639356873839,
+      "answer_inferable_yes": 0.9577916474595293
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851220-0h6LMWuJ95sKQq8pNDzE",
+      "evidence": "gen-dec-1795851231-flWwt247QgYf9Vs2i65X"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-022__before_aware",
+    "case_id": "halumem-memory-conflict-022",
+    "retrieval_policy": "before_aware",
+    "query": "Did Donald Smith decide to embrace structured travel over backpacking on Jul 26, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.990736890228179,
+        "conflicting": 0.0010648966058623218,
+        "underdetermined": 0.008198213165958618
+      },
+      "conflict_type": {
+        "none": 0.9894949946833699,
+        "true_conflict": 0.002279148341049927,
+        "temporal_update": 0.008225856975580094
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9991661842455116,
+        "relevant": 0.0002950255303792607,
+        "harmful": 0.0005387902241091976
+      },
+      "reference_evidence_present_yes": 0.0019239097183606283,
+      "answer_inferable_yes": 0.24996682776363888
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851237-OSgNpqZHHvf2naso5x1Z",
+      "evidence": "gen-dec-1795851243-juzO3itZ1TihxPlzvwdA"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-022__flat_bm25",
+    "case_id": "halumem-memory-conflict-022",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Donald Smith decide to embrace structured travel over backpacking on Jul 26, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.34940436322023466,
+        "conflicting": 0.5925486005749607,
+        "underdetermined": 0.05804703620480456
+      },
+      "conflict_type": {
+        "none": 0.23906582082698272,
+        "true_conflict": 0.7372051104441585,
+        "temporal_update": 0.02372906872885892
+      },
+      "out_of_slice_evidence": {
+        "none": 0.009303517564593178,
+        "relevant": 0.8957598720147838,
+        "harmful": 0.09493661042062301
+      },
+      "reference_evidence_present_yes": 0.9751817902428965,
+      "answer_inferable_yes": 0.9982302328094601
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851248-9zmCBq21OyTisATjcNzP",
+      "evidence": "gen-dec-1795851254-bzohmziGKH8uwswwR5du"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-022__query_aware",
+    "case_id": "halumem-memory-conflict-022",
+    "retrieval_policy": "query_aware",
+    "query": "Did Donald Smith decide to embrace structured travel over backpacking on Jul 26, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.21340344565427655,
+        "conflicting": 0.7089264125594836,
+        "underdetermined": 0.07767014178623982
+      },
+      "conflict_type": {
+        "none": 0.07357131048987825,
+        "true_conflict": 0.6014163180922797,
+        "temporal_update": 0.3250123714178421
+      },
+      "out_of_slice_evidence": {
+        "none": 0.004812274410610927,
+        "relevant": 0.8381681900305082,
+        "harmful": 0.1570195355588808
+      },
+      "reference_evidence_present_yes": 0.8952931398028745,
+      "answer_inferable_yes": 0.9823856458266119
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851260-WTupmiP0vuM9K6ACBQrt",
+      "evidence": "gen-dec-1795851266-S2tFLSMGw1kwofmDLhcz"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-022__strict_temporal",
+    "case_id": "halumem-memory-conflict-022",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Donald Smith decide to embrace structured travel over backpacking on Jul 26, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.990736890228179,
+        "conflicting": 0.0010648966058623218,
+        "underdetermined": 0.008198213165958618
+      },
+      "conflict_type": {
+        "none": 0.9894949946833699,
+        "true_conflict": 0.002279148341049927,
+        "temporal_update": 0.008225856975580094
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9991661842455116,
+        "relevant": 0.0002950255303792607,
+        "harmful": 0.0005387902241091976
+      },
+      "reference_evidence_present_yes": 0.0019239097183606283,
+      "answer_inferable_yes": 0.24996682776363888
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851272-NRphc2MfQoguna0A0OYV",
+      "evidence": "gen-dec-1795851279-5lWVrGWA1pe5Lx6PxyL7"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-022__transition_aware",
+    "case_id": "halumem-memory-conflict-022",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Donald Smith decide to embrace structured travel over backpacking on Jul 26, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.974992994794753,
+        "conflicting": 0.002101824318081634,
+        "underdetermined": 0.022905180887165442
+      },
+      "conflict_type": {
+        "none": 0.9686465405511895,
+        "true_conflict": 0.003441259182939637,
+        "temporal_update": 0.027912200265870796
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0899325064522604,
+        "relevant": 0.10649405621051787,
+        "harmful": 0.8035734373372218
+      },
+      "reference_evidence_present_yes": 0.0025554163898449246,
+      "answer_inferable_yes": 0.30299556273142936
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851284-lh9ZBJZRLY8DipINAoi5",
+      "evidence": "gen-dec-1795851290-CBuojO8IVnrbatQoY9Fh"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-023__before_aware",
+    "case_id": "halumem-memory-conflict-023",
+    "retrieval_policy": "before_aware",
+    "query": "Did Donald feel only stress without any accomplishment after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9306274772720193,
+        "conflicting": 0.017999146844829964,
+        "underdetermined": 0.051373375883150704
+      },
+      "conflict_type": {
+        "none": 0.8257405834324715,
+        "true_conflict": 0.014280891652716076,
+        "temporal_update": 0.15997852491481235
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9934568215405356,
+        "relevant": 0.002572384065877589,
+        "harmful": 0.003970794393586883
+      },
+      "reference_evidence_present_yes": 0.18450362688798247,
+      "answer_inferable_yes": 0.650655446444036
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851296-HE1isLSwIyPQGRCuHcDu",
+      "evidence": "gen-dec-1795851302-zA47JgoZ9Vm7m6HLTVcx"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-023__flat_bm25",
+    "case_id": "halumem-memory-conflict-023",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Donald feel only stress without any accomplishment after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7642495770531482,
+        "conflicting": 0.09100011491843865,
+        "underdetermined": 0.14475030802841307
+      },
+      "conflict_type": {
+        "none": 0.45953286227779183,
+        "true_conflict": 0.2005608069403451,
+        "temporal_update": 0.33990633078186305
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006052994788029588,
+        "relevant": 0.8626928463356236,
+        "harmful": 0.13125415887634687
+      },
+      "reference_evidence_present_yes": 0.9753090403570689,
+      "answer_inferable_yes": 0.32015773986759216
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851307-OmGf01NyttuYRqENCWzC",
+      "evidence": "gen-dec-1795851313-mfVAlvmN7CKifPDlc4FP"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-023__query_aware",
+    "case_id": "halumem-memory-conflict-023",
+    "retrieval_policy": "query_aware",
+    "query": "Did Donald feel only stress without any accomplishment after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7487385946641348,
+        "conflicting": 0.017654944027763003,
+        "underdetermined": 0.23360646130810234
+      },
+      "conflict_type": {
+        "none": 0.6357926496034622,
+        "true_conflict": 0.023654415026986935,
+        "temporal_update": 0.3405529353695509
+      },
+      "out_of_slice_evidence": {
+        "none": 0.004925124479348164,
+        "relevant": 0.8630597351889043,
+        "harmful": 0.1320151403317474
+      },
+      "reference_evidence_present_yes": 0.0075296925226749955,
+      "answer_inferable_yes": 0.05233869432244333
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851319-vfXIjra4K2OAfXFTd33P",
+      "evidence": "gen-dec-1795851325-Tn3HUPV7tfG50rc4hk2D"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-023__strict_temporal",
+    "case_id": "halumem-memory-conflict-023",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Donald feel only stress without any accomplishment after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9306274772720193,
+        "conflicting": 0.017999146844829964,
+        "underdetermined": 0.051373375883150704
+      },
+      "conflict_type": {
+        "none": 0.8257405834324715,
+        "true_conflict": 0.014280891652716076,
+        "temporal_update": 0.15997852491481235
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9934568215405356,
+        "relevant": 0.002572384065877589,
+        "harmful": 0.003970794393586883
+      },
+      "reference_evidence_present_yes": 0.18450362688798247,
+      "answer_inferable_yes": 0.650655446444036
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851330-L5JssATevmIjHokInVT0",
+      "evidence": "gen-dec-1795851336-36IA75srNx1Aydvrisly"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-023__transition_aware",
+    "case_id": "halumem-memory-conflict-023",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Donald feel only stress without any accomplishment after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9306274772720193,
+        "conflicting": 0.017999146844829964,
+        "underdetermined": 0.051373375883150704
+      },
+      "conflict_type": {
+        "none": 0.8257405834324715,
+        "true_conflict": 0.014280891652716076,
+        "temporal_update": 0.15997852491481235
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9934568215405356,
+        "relevant": 0.002572384065877589,
+        "harmful": 0.003970794393586883
+      },
+      "reference_evidence_present_yes": 0.18450362688798247,
+      "answer_inferable_yes": 0.650655446444036
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851792-jaJhMbXUzBIbYQlij7VA",
+      "evidence": "gen-dec-1795851797-KdXf6mpThdqhYMulO94V"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-024__before_aware",
+    "case_id": "halumem-memory-conflict-024",
+    "retrieval_policy": "before_aware",
+    "query": "Did Donald lose contact with his key supporters after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8044343770737598,
+        "conflicting": 0.006710396316594058,
+        "underdetermined": 0.18885522660964615
+      },
+      "conflict_type": {
+        "none": 0.9146369955539513,
+        "true_conflict": 0.010388919087048355,
+        "temporal_update": 0.07497408535900045
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9942314589022204,
+        "relevant": 0.0026377744311001034,
+        "harmful": 0.0031307666666792492
+      },
+      "reference_evidence_present_yes": 0.1831166728161175,
+      "answer_inferable_yes": 0.8643821306566285
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851803-VJFwkeDFSuiWvhzEUchj",
+      "evidence": "gen-dec-1795851809-7Y1ai1dPpoksAEXPqVG8"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-024__flat_bm25",
+    "case_id": "halumem-memory-conflict-024",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Donald lose contact with his key supporters after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8579984855690626,
+        "conflicting": 0.01349852539525399,
+        "underdetermined": 0.12850298903568344
+      },
+      "conflict_type": {
+        "none": 0.8806735572128487,
+        "true_conflict": 0.02011867707563826,
+        "temporal_update": 0.099207765711513
+      },
+      "out_of_slice_evidence": {
+        "none": 0.003503172594634436,
+        "relevant": 0.9391052303885863,
+        "harmful": 0.057391597016779206
+      },
+      "reference_evidence_present_yes": 0.9893763865894529,
+      "answer_inferable_yes": 0.6643778673023979
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851815-LfjTq4MStY9rZGqBB9ee",
+      "evidence": "gen-dec-1795851820-9PlYfyC5DQS7XfTzQ5hJ"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-024__query_aware",
+    "case_id": "halumem-memory-conflict-024",
+    "retrieval_policy": "query_aware",
+    "query": "Did Donald lose contact with his key supporters after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7627308922681707,
+        "conflicting": 0.013110668990407326,
+        "underdetermined": 0.22415843874142197
+      },
+      "conflict_type": {
+        "none": 0.823936284964133,
+        "true_conflict": 0.016116572546540642,
+        "temporal_update": 0.15994714248932637
+      },
+      "out_of_slice_evidence": {
+        "none": 0.008811600962614172,
+        "relevant": 0.7995217435985712,
+        "harmful": 0.1916666554388145
+      },
+      "reference_evidence_present_yes": 0.16408081286856013,
+      "answer_inferable_yes": 0.8751487008481076
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851826-cTatdwTGGyce8LeVwoFk",
+      "evidence": "gen-dec-1795851832-ONePRMiu9olwiiEmnGxL"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-024__strict_temporal",
+    "case_id": "halumem-memory-conflict-024",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Donald lose contact with his key supporters after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8044343770737598,
+        "conflicting": 0.006710396316594058,
+        "underdetermined": 0.18885522660964615
+      },
+      "conflict_type": {
+        "none": 0.9146369955539513,
+        "true_conflict": 0.010388919087048355,
+        "temporal_update": 0.07497408535900045
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9942314589022204,
+        "relevant": 0.0026377744311001034,
+        "harmful": 0.0031307666666792492
+      },
+      "reference_evidence_present_yes": 0.1831166728161175,
+      "answer_inferable_yes": 0.8643821306566285
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851842-14waZWAp06qNAh4no6Pj",
+      "evidence": "gen-dec-1795851848-WAjWFAJjt9Wn4QvU19by"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-024__transition_aware",
+    "case_id": "halumem-memory-conflict-024",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Donald lose contact with his key supporters after his promotion on 2029-11-20?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8149590948997628,
+        "conflicting": 0.014445749076777195,
+        "underdetermined": 0.17059515602346012
+      },
+      "conflict_type": {
+        "none": 0.821686117679115,
+        "true_conflict": 0.01913027981919254,
+        "temporal_update": 0.15918360250169247
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0048352972981269325,
+        "relevant": 0.9344572876530197,
+        "harmful": 0.06070741504885324
+      },
+      "reference_evidence_present_yes": 0.17747733960649445,
+      "answer_inferable_yes": 0.8487724085144501
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851854-ITERqa2tmqsw9ldgbMZb",
+      "evidence": "gen-dec-1795851860-tStvfO72h8uvj2iMa3P2"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-025__before_aware",
+    "case_id": "halumem-memory-conflict-025",
+    "retrieval_policy": "before_aware",
+    "query": "Did Karen Brown express a dislike for small dogs during her visit on Nov 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9071093458288955,
+        "conflicting": 0.0293592459675385,
+        "underdetermined": 0.06353140820356609
+      },
+      "conflict_type": {
+        "none": 0.9490831844207064,
+        "true_conflict": 0.04252307088816882,
+        "temporal_update": 0.00839374469112479
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9984740182637492,
+        "relevant": 0.0004946484848192961,
+        "harmful": 0.0010313332514315398
+      },
+      "reference_evidence_present_yes": 0.0021580790278163983,
+      "answer_inferable_yes": 0.9699798549940275
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851865-MGe5sQqRYauoSJBTRotA",
+      "evidence": "gen-dec-1795851871-Q154xbBDV3uVGjPhQPT0"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-025__flat_bm25",
+    "case_id": "halumem-memory-conflict-025",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Karen Brown express a dislike for small dogs during her visit on Nov 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7804458324252739,
+        "conflicting": 0.049391969977828916,
+        "underdetermined": 0.1701621975968971
+      },
+      "conflict_type": {
+        "none": 0.6497426106213433,
+        "true_conflict": 0.0516523013459277,
+        "temporal_update": 0.2986050880327291
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0033499865661544377,
+        "relevant": 0.9296196667009988,
+        "harmful": 0.06703034673284666
+      },
+      "reference_evidence_present_yes": 0.7134706056856578,
+      "answer_inferable_yes": 0.8428025085666331
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851877-ZoLoWxqONyEyoksUEFlR",
+      "evidence": "gen-dec-1795851883-Wtjvs9RvBc58pqZgNMrw"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-025__query_aware",
+    "case_id": "halumem-memory-conflict-025",
+    "retrieval_policy": "query_aware",
+    "query": "Did Karen Brown express a dislike for small dogs during her visit on Nov 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9071093458288955,
+        "conflicting": 0.0293592459675385,
+        "underdetermined": 0.06353140820356609
+      },
+      "conflict_type": {
+        "none": 0.9490831844207064,
+        "true_conflict": 0.04252307088816882,
+        "temporal_update": 0.00839374469112479
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9984740182637492,
+        "relevant": 0.0004946484848192961,
+        "harmful": 0.0010313332514315398
+      },
+      "reference_evidence_present_yes": 0.0021580790278163983,
+      "answer_inferable_yes": 0.9699798549940275
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851889-w4FM9jYuTngKUpZQx0HX",
+      "evidence": "gen-dec-1795851894-dJCraSOXybDTyTqZmDLu"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-025__strict_temporal",
+    "case_id": "halumem-memory-conflict-025",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Karen Brown express a dislike for small dogs during her visit on Nov 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9071093458288955,
+        "conflicting": 0.0293592459675385,
+        "underdetermined": 0.06353140820356609
+      },
+      "conflict_type": {
+        "none": 0.9490831844207064,
+        "true_conflict": 0.04252307088816882,
+        "temporal_update": 0.00839374469112479
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9984740182637492,
+        "relevant": 0.0004946484848192961,
+        "harmful": 0.0010313332514315398
+      },
+      "reference_evidence_present_yes": 0.0021580790278163983,
+      "answer_inferable_yes": 0.9699798549940275
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851900-N31oZzT4Zs0E89FDpkLb",
+      "evidence": "gen-dec-1795851906-y2IoeKtg6BAH9eJvsymN"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-025__transition_aware",
+    "case_id": "halumem-memory-conflict-025",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Karen Brown express a dislike for small dogs during her visit on Nov 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9071093458288955,
+        "conflicting": 0.0293592459675385,
+        "underdetermined": 0.06353140820356609
+      },
+      "conflict_type": {
+        "none": 0.9490831844207064,
+        "true_conflict": 0.04252307088816882,
+        "temporal_update": 0.00839374469112479
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9984740182637492,
+        "relevant": 0.0004946484848192961,
+        "harmful": 0.0010313332514315398
+      },
+      "reference_evidence_present_yes": 0.0021580790278163983,
+      "answer_inferable_yes": 0.9699798549940275
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851911-dkgB0a7x671GTu4zJB7I",
+      "evidence": "gen-dec-1795851917-6xCC7fcrxJgxN6LutE0d"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-026__before_aware",
+    "case_id": "halumem-memory-conflict-026",
+    "retrieval_policy": "before_aware",
+    "query": "Does Karen Brown find freelancing restrictive in managing her health as of October 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9853834295092417,
+        "conflicting": 0.003590804574854573,
+        "underdetermined": 0.011025765915903603
+      },
+      "conflict_type": {
+        "none": 0.9617423574743922,
+        "true_conflict": 0.006976664943449689,
+        "temporal_update": 0.031280977582158115
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9971853844409961,
+        "relevant": 0.0012719988020858373,
+        "harmful": 0.0015426167569179395
+      },
+      "reference_evidence_present_yes": 0.8486662470973756,
+      "answer_inferable_yes": 0.9962932948192519
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851923-55OI6eLKw0iKX0QQcCuV",
+      "evidence": "gen-dec-1795851929-vyzRqUee5l9mdYPt6hIS"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-026__flat_bm25",
+    "case_id": "halumem-memory-conflict-026",
+    "retrieval_policy": "flat_bm25",
+    "query": "Does Karen Brown find freelancing restrictive in managing her health as of October 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8925049487775721,
+        "conflicting": 0.03060857950645214,
+        "underdetermined": 0.0768864717159756
+      },
+      "conflict_type": {
+        "none": 0.5275499251709724,
+        "true_conflict": 0.024286395237438002,
+        "temporal_update": 0.44816367959158954
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006535567947409745,
+        "relevant": 0.5594922647955182,
+        "harmful": 0.43397216725707205
+      },
+      "reference_evidence_present_yes": 0.7359603310375532,
+      "answer_inferable_yes": 0.9935020716167283
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851935-iPasISYZIXQwwrOnkLJ6",
+      "evidence": "gen-dec-1795851949-QPdg60y6j8rNoC82geld"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-026__query_aware",
+    "case_id": "halumem-memory-conflict-026",
+    "retrieval_policy": "query_aware",
+    "query": "Does Karen Brown find freelancing restrictive in managing her health as of October 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9853834295092417,
+        "conflicting": 0.003590804574854573,
+        "underdetermined": 0.011025765915903603
+      },
+      "conflict_type": {
+        "none": 0.9617423574743922,
+        "true_conflict": 0.006976664943449689,
+        "temporal_update": 0.031280977582158115
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9971853844409961,
+        "relevant": 0.0012719988020858373,
+        "harmful": 0.0015426167569179395
+      },
+      "reference_evidence_present_yes": 0.8486662470973756,
+      "answer_inferable_yes": 0.9962932948192519
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851955-uhlGdHSNfDdi8S4u82T9",
+      "evidence": "gen-dec-1795851961-7uV0yvAT6eWWE8X7oa15"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-026__strict_temporal",
+    "case_id": "halumem-memory-conflict-026",
+    "retrieval_policy": "strict_temporal",
+    "query": "Does Karen Brown find freelancing restrictive in managing her health as of October 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9853834295092417,
+        "conflicting": 0.003590804574854573,
+        "underdetermined": 0.011025765915903603
+      },
+      "conflict_type": {
+        "none": 0.9617423574743922,
+        "true_conflict": 0.006976664943449689,
+        "temporal_update": 0.031280977582158115
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9971853844409961,
+        "relevant": 0.0012719988020858373,
+        "harmful": 0.0015426167569179395
+      },
+      "reference_evidence_present_yes": 0.8486662470973756,
+      "answer_inferable_yes": 0.9962932948192519
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851967-gbXr5TL8t01W44UjYall",
+      "evidence": "gen-dec-1795851973-re0Ty4pFfnsIZrMuDVpe"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-026__transition_aware",
+    "case_id": "halumem-memory-conflict-026",
+    "retrieval_policy": "transition_aware",
+    "query": "Does Karen Brown find freelancing restrictive in managing her health as of October 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9853834295092417,
+        "conflicting": 0.003590804574854573,
+        "underdetermined": 0.011025765915903603
+      },
+      "conflict_type": {
+        "none": 0.9617423574743922,
+        "true_conflict": 0.006976664943449689,
+        "temporal_update": 0.031280977582158115
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9971853844409961,
+        "relevant": 0.0012719988020858373,
+        "harmful": 0.0015426167569179395
+      },
+      "reference_evidence_present_yes": 0.8486662470973756,
+      "answer_inferable_yes": 0.9962932948192519
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851978-Q7iBSXvmHwdgAvIojgTs",
+      "evidence": "gen-dec-1795851984-BsU3fzZrLUV65Ei88G6h"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-027__before_aware",
+    "case_id": "halumem-memory-conflict-027",
+    "retrieval_policy": "before_aware",
+    "query": "Did Christopher Anderson launch mobility programs on Apr 05, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5012388048191448,
+        "conflicting": 0.20898468691747835,
+        "underdetermined": 0.2897765082633768
+      },
+      "conflict_type": {
+        "none": 0.6107041003959126,
+        "true_conflict": 0.35141800344352275,
+        "temporal_update": 0.0378778961605646
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9918545093197909,
+        "relevant": 0.0019123609214691355,
+        "harmful": 0.006233129758739939
+      },
+      "reference_evidence_present_yes": 0.0007639312186935554,
+      "answer_inferable_yes": 0.21289751388446276
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795851990-5jmKv8zEDS0PQeyIa75A",
+      "evidence": "gen-dec-1795851995-OZl9my6Ub8XzQxPEM1Kf"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-027__flat_bm25",
+    "case_id": "halumem-memory-conflict-027",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Christopher Anderson launch mobility programs on Apr 05, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7887760554146828,
+        "conflicting": 0.15881413083176515,
+        "underdetermined": 0.05240981375355213
+      },
+      "conflict_type": {
+        "none": 0.5833315388824076,
+        "true_conflict": 0.18736209443374016,
+        "temporal_update": 0.22930636668385226
+      },
+      "out_of_slice_evidence": {
+        "none": 0.003009081956264069,
+        "relevant": 0.8996277146536328,
+        "harmful": 0.0973632033901032
+      },
+      "reference_evidence_present_yes": 0.9979931333525668,
+      "answer_inferable_yes": 0.9720032515994368
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795852001-j1EWbpY2rtqNvujRJt9S",
+      "evidence": "gen-dec-1795852007-fx0qqQCMlGW9Th7olocd"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-027__query_aware",
+    "case_id": "halumem-memory-conflict-027",
+    "retrieval_policy": "query_aware",
+    "query": "Did Christopher Anderson launch mobility programs on Apr 05, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5012388048191448,
+        "conflicting": 0.20898468691747835,
+        "underdetermined": 0.2897765082633768
+      },
+      "conflict_type": {
+        "none": 0.6107041003959126,
+        "true_conflict": 0.35141800344352275,
+        "temporal_update": 0.0378778961605646
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9918545093197909,
+        "relevant": 0.0019123609214691355,
+        "harmful": 0.006233129758739939
+      },
+      "reference_evidence_present_yes": 0.0007639312186935554,
+      "answer_inferable_yes": 0.21289751388446276
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795852013-tFRq4nCTX6JExEmq3Kkc",
+      "evidence": "gen-dec-1795852018-cam2xX9CFyoyxFNp0SH1"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-027__strict_temporal",
+    "case_id": "halumem-memory-conflict-027",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Christopher Anderson launch mobility programs on Apr 05, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5012388048191448,
+        "conflicting": 0.20898468691747835,
+        "underdetermined": 0.2897765082633768
+      },
+      "conflict_type": {
+        "none": 0.6107041003959126,
+        "true_conflict": 0.35141800344352275,
+        "temporal_update": 0.0378778961605646
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9918545093197909,
+        "relevant": 0.0019123609214691355,
+        "harmful": 0.006233129758739939
+      },
+      "reference_evidence_present_yes": 0.0007639312186935554,
+      "answer_inferable_yes": 0.21289751388446276
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795852024-r1lDFQPMp2igPDcWbPCy",
+      "evidence": "gen-dec-1795852030-eYgI5TfI2Jk2QJrpLAet"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-027__transition_aware",
+    "case_id": "halumem-memory-conflict-027",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Christopher Anderson launch mobility programs on Apr 05, 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5012388048191448,
+        "conflicting": 0.20898468691747835,
+        "underdetermined": 0.2897765082633768
+      },
+      "conflict_type": {
+        "none": 0.6107041003959126,
+        "true_conflict": 0.35141800344352275,
+        "temporal_update": 0.0378778961605646
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9918545093197909,
+        "relevant": 0.0019123609214691355,
+        "harmful": 0.006233129758739939
+      },
+      "reference_evidence_present_yes": 0.0007639312186935554,
+      "answer_inferable_yes": 0.21289751388446276
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795852036-Ammbxbf3N4iTOJjeDYDd",
+      "evidence": "gen-dec-1795852042-RQ86dI0k9QL39v69GNUM"
+    }
   }
 ]
