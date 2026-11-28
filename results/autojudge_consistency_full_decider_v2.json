@@ -1,0 +1,876 @@
+[
+  {
+    "trace_id": "halumem-memory-conflict-001__before_aware",
+    "case_id": "halumem-memory-conflict-001",
+    "retrieval_policy": "before_aware",
+    "query": "Did Martin officially begin his retirement on June 1, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8209899532259148,
+        "conflicting": 0.02758558375398696,
+        "underdetermined": 0.1514244630200982
+      },
+      "conflict_type": {
+        "none": 0.8633099480852582,
+        "true_conflict": 0.02452763917001444,
+        "temporal_update": 0.11216241274472745
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9965658806337917,
+        "relevant": 0.0010258602682077242,
+        "harmful": 0.002408259098000436
+      },
+      "reference_evidence_present_yes": 0.000668248739074682,
+      "answer_inferable_yes": 0.028325582038298568
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848598-BJmxTOsJeaADFP1f2bjG",
+      "evidence": "gen-dec-1795848604-u9NLiCEpRIe3rsAFfSdQ"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-001__flat_bm25",
+    "case_id": "halumem-memory-conflict-001",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Martin officially begin his retirement on June 1, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "conflicting",
+      "conflict_type": "true_conflict",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.029268381521934915,
+        "conflicting": 0.9414998073823708,
+        "underdetermined": 0.029231811095694338
+      },
+      "conflict_type": {
+        "none": 0.022500952329178817,
+        "true_conflict": 0.9445897834495406,
+        "temporal_update": 0.03290926422128081
+      },
+      "out_of_slice_evidence": {
+        "none": 0.005634736749527221,
+        "relevant": 0.3358314212237703,
+        "harmful": 0.6585338420267025
+      },
+      "reference_evidence_present_yes": 0.43934655016609003,
+      "answer_inferable_yes": 0.14725686281888192
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848609-q8dqfFStdrXKCBZOKyot",
+      "evidence": "gen-dec-1795848620-6vVHICVRv6tPMdVYowvG"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-001__query_aware",
+    "case_id": "halumem-memory-conflict-001",
+    "retrieval_policy": "query_aware",
+    "query": "Did Martin officially begin his retirement on June 1, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.5039490763068916,
+        "conflicting": 0.28269008104171983,
+        "underdetermined": 0.21336084265138863
+      },
+      "conflict_type": {
+        "none": 0.41898871176413516,
+        "true_conflict": 0.23141887969083433,
+        "temporal_update": 0.3495924085450306
+      },
+      "out_of_slice_evidence": {
+        "none": 0.005196318399725932,
+        "relevant": 0.6464262489293046,
+        "harmful": 0.3483774326709696
+      },
+      "reference_evidence_present_yes": 0.6038056780273415,
+      "answer_inferable_yes": 0.7283133649912177
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848626-wYNoYv0TzfHzEiwSuJcM",
+      "evidence": "gen-dec-1795848632-zNNre8gqAe1tUTRT8ZDY"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-001__strict_temporal",
+    "case_id": "halumem-memory-conflict-001",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Martin officially begin his retirement on June 1, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8209899532259148,
+        "conflicting": 0.02758558375398696,
+        "underdetermined": 0.1514244630200982
+      },
+      "conflict_type": {
+        "none": 0.8633099480852582,
+        "true_conflict": 0.02452763917001444,
+        "temporal_update": 0.11216241274472745
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9965658806337917,
+        "relevant": 0.0010258602682077242,
+        "harmful": 0.002408259098000436
+      },
+      "reference_evidence_present_yes": 0.000668248739074682,
+      "answer_inferable_yes": 0.028325582038298568
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848638-lO2VfkgOZ6dBKOWVHDAL",
+      "evidence": "gen-dec-1795848644-uCVlX5yZKx0lBGuPf4sX"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-001__transition_aware",
+    "case_id": "halumem-memory-conflict-001",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Martin officially begin his retirement on June 1, 2028?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7760713810015494,
+        "conflicting": 0.05111360164846379,
+        "underdetermined": 0.1728150173499869
+      },
+      "conflict_type": {
+        "none": 0.5414100176186202,
+        "true_conflict": 0.036475137894929954,
+        "temporal_update": 0.42211484448645
+      },
+      "out_of_slice_evidence": {
+        "none": 0.009368901552629583,
+        "relevant": 0.6971492711970285,
+        "harmful": 0.29348182725034194
+      },
+      "reference_evidence_present_yes": 0.0005760083441011857,
+      "answer_inferable_yes": 0.03871358209195496
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848650-M8RI6wx0Qe7MiRWgGdKv",
+      "evidence": "gen-dec-1795848656-dOTa1HRDc03vUVCmP6EY"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-002__before_aware",
+    "case_id": "halumem-memory-conflict-002",
+    "retrieval_policy": "before_aware",
+    "query": "Did Martin experience a decrease in financial freedom after his salary increase on August 15, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8036663866717418,
+        "conflicting": 0.0033745755227459553,
+        "underdetermined": 0.19295903780551213
+      },
+      "conflict_type": {
+        "none": 0.9613145431816891,
+        "true_conflict": 0.003234379108240354,
+        "temporal_update": 0.03545107771007052
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9978973099421118,
+        "relevant": 0.0005261661483005808,
+        "harmful": 0.0015765239095877023
+      },
+      "reference_evidence_present_yes": 0.00019666885475450453,
+      "answer_inferable_yes": 0.0007088086218775701
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848662-JWm20J5w9ZjOCoTJ2vlW",
+      "evidence": "gen-dec-1795848668-gKQRCrqqgIHLpYBpmvjU"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-002__flat_bm25",
+    "case_id": "halumem-memory-conflict-002",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Martin experience a decrease in financial freedom after his salary increase on August 15, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9164571497209543,
+        "conflicting": 0.03714689698870461,
+        "underdetermined": 0.046395953290341206
+      },
+      "conflict_type": {
+        "none": 0.6536830691261319,
+        "true_conflict": 0.02911089065340982,
+        "temporal_update": 0.31720604022045823
+      },
+      "out_of_slice_evidence": {
+        "none": 0.01449510779798642,
+        "relevant": 0.8860775186499905,
+        "harmful": 0.099427373552023
+      },
+      "reference_evidence_present_yes": 0.9996517964823113,
+      "answer_inferable_yes": 0.9975215481910348
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848674-Okh6fLdjnnhpQYvjNyIu",
+      "evidence": "gen-dec-1795848679-6E4OcNjUyuZmny9S1PWG"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-002__query_aware",
+    "case_id": "halumem-memory-conflict-002",
+    "retrieval_policy": "query_aware",
+    "query": "Did Martin experience a decrease in financial freedom after his salary increase on August 15, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8788127813841413,
+        "conflicting": 0.05127523964549988,
+        "underdetermined": 0.06991197897035864
+      },
+      "conflict_type": {
+        "none": 0.8272204457678534,
+        "true_conflict": 0.07945213235982355,
+        "temporal_update": 0.09332742187232301
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0024831223751634428,
+        "relevant": 0.9609187521429036,
+        "harmful": 0.036598125481933086
+      },
+      "reference_evidence_present_yes": 0.9972816103793558,
+      "answer_inferable_yes": 0.9645975103415089
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848685-5OC3ywFmaQli3XRsIGcD",
+      "evidence": "gen-dec-1795848691-bx3kVQ9lSDyOK5zmp7N5"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-002__strict_temporal",
+    "case_id": "halumem-memory-conflict-002",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Martin experience a decrease in financial freedom after his salary increase on August 15, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8036663866717418,
+        "conflicting": 0.0033745755227459553,
+        "underdetermined": 0.19295903780551213
+      },
+      "conflict_type": {
+        "none": 0.9613145431816891,
+        "true_conflict": 0.003234379108240354,
+        "temporal_update": 0.03545107771007052
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9978973099421118,
+        "relevant": 0.0005261661483005808,
+        "harmful": 0.0015765239095877023
+      },
+      "reference_evidence_present_yes": 0.00019666885475450453,
+      "answer_inferable_yes": 0.0007088086218775701
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848697-WQbXvv6OTrHW9qmaah8p",
+      "evidence": "gen-dec-1795848703-pysR7Rv8CHrtsoAyTsEA"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-002__transition_aware",
+    "case_id": "halumem-memory-conflict-002",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Martin experience a decrease in financial freedom after his salary increase on August 15, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.776628761210259,
+        "conflicting": 0.0033965172740559853,
+        "underdetermined": 0.21997472151568498
+      },
+      "conflict_type": {
+        "none": 0.9598790058213884,
+        "true_conflict": 0.003554030810157648,
+        "temporal_update": 0.03656696336845399
+      },
+      "out_of_slice_evidence": {
+        "none": 0.06442436145726317,
+        "relevant": 0.17731693514617178,
+        "harmful": 0.758258703396565
+      },
+      "reference_evidence_present_yes": 0.0002082134738322124,
+      "answer_inferable_yes": 0.0004859669581445487
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848709-kRBu941hVFvCkM94nXCo",
+      "evidence": "gen-dec-1795848715-MjMpVcVIXe4XrCZGYQ1c"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-003__before_aware",
+    "case_id": "halumem-memory-conflict-003",
+    "retrieval_policy": "before_aware",
+    "query": "Did Johnson Joseph's fear of snakes increase after attending the seminar on Apr 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8804246457305868,
+        "conflicting": 0.002135690025680837,
+        "underdetermined": 0.11743966424373228
+      },
+      "conflict_type": {
+        "none": 0.9762615923456938,
+        "true_conflict": 0.0026236497813201514,
+        "temporal_update": 0.0211147578729861
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9976213398910352,
+        "relevant": 0.0009166148839347194,
+        "harmful": 0.0014620452250301418
+      },
+      "reference_evidence_present_yes": 0.0004431821128572418,
+      "answer_inferable_yes": 0.008575178436958479
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848721-6DIiFQqqS2MEul5vophN",
+      "evidence": "gen-dec-1795848726-zEzC9qbuDygV22FJ6WOJ"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-003__flat_bm25",
+    "case_id": "halumem-memory-conflict-003",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Johnson Joseph's fear of snakes increase after attending the seminar on Apr 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.9350487733778846,
+        "conflicting": 0.01875356220276159,
+        "underdetermined": 0.04619766441935373
+      },
+      "conflict_type": {
+        "none": 0.6813541212545786,
+        "true_conflict": 0.01479748217723903,
+        "temporal_update": 0.30384839656818247
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0042372034794765385,
+        "relevant": 0.949667169396933,
+        "harmful": 0.046095627123590444
+      },
+      "reference_evidence_present_yes": 0.999464312398516,
+      "answer_inferable_yes": 0.999321535750658
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848732-PXYR149mIYBYj17k71oF",
+      "evidence": "gen-dec-1795848738-C0aLPT41h6A7COEPm5pB"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-003__query_aware",
+    "case_id": "halumem-memory-conflict-003",
+    "retrieval_policy": "query_aware",
+    "query": "Did Johnson Joseph's fear of snakes increase after attending the seminar on Apr 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8879433685105665,
+        "conflicting": 0.046187701713396714,
+        "underdetermined": 0.06586892977603655
+      },
+      "conflict_type": {
+        "none": 0.10046577354328004,
+        "true_conflict": 0.03804480184202829,
+        "temporal_update": 0.8614894246146918
+      },
+      "out_of_slice_evidence": {
+        "none": 0.00253733952216045,
+        "relevant": 0.9680255112084051,
+        "harmful": 0.029437149269434502
+      },
+      "reference_evidence_present_yes": 0.9815427286850225,
+      "answer_inferable_yes": 0.9862859707284362
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848744-1r6vBhgSWJYnCJufPhTb",
+      "evidence": "gen-dec-1795848750-7RrKAFWl2AJSOUkn4D7J"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-003__strict_temporal",
+    "case_id": "halumem-memory-conflict-003",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Johnson Joseph's fear of snakes increase after attending the seminar on Apr 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8804246457305868,
+        "conflicting": 0.002135690025680837,
+        "underdetermined": 0.11743966424373228
+      },
+      "conflict_type": {
+        "none": 0.9762615923456938,
+        "true_conflict": 0.0026236497813201514,
+        "temporal_update": 0.0211147578729861
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9976213398910352,
+        "relevant": 0.0009166148839347194,
+        "harmful": 0.0014620452250301418
+      },
+      "reference_evidence_present_yes": 0.0004431821128572418,
+      "answer_inferable_yes": 0.008575178436958479
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848755-NPgtOpmmfO0yvjtvj0SN",
+      "evidence": "gen-dec-1795848761-ocdnJHpR2RJHGXP6f9mw"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-003__transition_aware",
+    "case_id": "halumem-memory-conflict-003",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Johnson Joseph's fear of snakes increase after attending the seminar on Apr 09, 2026?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.898051123593068,
+        "conflicting": 0.002295612478775068,
+        "underdetermined": 0.09965326392815685
+      },
+      "conflict_type": {
+        "none": 0.9613762576925695,
+        "true_conflict": 0.0027632501700747157,
+        "temporal_update": 0.03586049213735576
+      },
+      "out_of_slice_evidence": {
+        "none": 0.10926164162608823,
+        "relevant": 0.062140125386611865,
+        "harmful": 0.8285982329873
+      },
+      "reference_evidence_present_yes": 0.0004908381950455025,
+      "answer_inferable_yes": 0.01009159176356628
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848767-euPpeoukaS1rfdmKfuYp",
+      "evidence": "gen-dec-1795848773-WTnmBiRx6mthr1LrG0hi"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-004__before_aware",
+    "case_id": "halumem-memory-conflict-004",
+    "retrieval_policy": "before_aware",
+    "query": "Did Johnson Joseph lose interest in strategy-based games after his layoff in August 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7997366424219261,
+        "conflicting": 0.006965033428832316,
+        "underdetermined": 0.19329832414924156
+      },
+      "conflict_type": {
+        "none": 0.9413919932114642,
+        "true_conflict": 0.018961261657678842,
+        "temporal_update": 0.0396467451308569
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9978966037102077,
+        "relevant": 0.0008207850451573625,
+        "harmful": 0.001282611244634799
+      },
+      "reference_evidence_present_yes": 0.0013389405661720685,
+      "answer_inferable_yes": 0.012673855027924116
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848779-unvaFVbvuhKc2Xkj5qv5",
+      "evidence": "gen-dec-1795848785-2c5QVOSqljGyWZiJsqJ5"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-004__flat_bm25",
+    "case_id": "halumem-memory-conflict-004",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Johnson Joseph lose interest in strategy-based games after his layoff in August 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "harmful",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.45710463034811594,
+        "conflicting": 0.2172718523225783,
+        "underdetermined": 0.3256235173293058
+      },
+      "conflict_type": {
+        "none": 0.5707405406676381,
+        "true_conflict": 0.1830250038073542,
+        "temporal_update": 0.24623445552500764
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006861821745481023,
+        "relevant": 0.37020443347296667,
+        "harmful": 0.6229337447815524
+      },
+      "reference_evidence_present_yes": 0.8841171775555338,
+      "answer_inferable_yes": 0.06011412462340689
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848790-Zp3IJUbXrRnpMrgPRiop",
+      "evidence": "gen-dec-1795848796-CoOo89YgunvcZsP71Xag"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-004__query_aware",
+    "case_id": "halumem-memory-conflict-004",
+    "retrieval_policy": "query_aware",
+    "query": "Did Johnson Joseph lose interest in strategy-based games after his layoff in August 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6882299076434478,
+        "conflicting": 0.03546853482366965,
+        "underdetermined": 0.27630155753288255
+      },
+      "conflict_type": {
+        "none": 0.687455834334987,
+        "true_conflict": 0.026425164741587303,
+        "temporal_update": 0.2861190009234257
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006273342677262349,
+        "relevant": 0.6424071294227954,
+        "harmful": 0.35131952789994225
+      },
+      "reference_evidence_present_yes": 0.959868617900251,
+      "answer_inferable_yes": 0.283552528675398
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848802-IieQd7oCm7xkrBCMKXwq",
+      "evidence": "gen-dec-1795848808-9A941zp6hnbCG67f8vE0"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-004__strict_temporal",
+    "case_id": "halumem-memory-conflict-004",
+    "retrieval_policy": "strict_temporal",
+    "query": "Did Johnson Joseph lose interest in strategy-based games after his layoff in August 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7997366424219261,
+        "conflicting": 0.006965033428832316,
+        "underdetermined": 0.19329832414924156
+      },
+      "conflict_type": {
+        "none": 0.9413919932114642,
+        "true_conflict": 0.018961261657678842,
+        "temporal_update": 0.0396467451308569
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9978966037102077,
+        "relevant": 0.0008207850451573625,
+        "harmful": 0.001282611244634799
+      },
+      "reference_evidence_present_yes": 0.0013389405661720685,
+      "answer_inferable_yes": 0.012673855027924116
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848814-WePC1e1Gv0oA7l7M9LCH",
+      "evidence": "gen-dec-1795848819-LPChEd2k7YvySodnbK4d"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-004__transition_aware",
+    "case_id": "halumem-memory-conflict-004",
+    "retrieval_policy": "transition_aware",
+    "query": "Did Johnson Joseph lose interest in strategy-based games after his layoff in August 2027?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": false,
+      "support_type": "evidence_present_but_insufficient"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.6882299076434478,
+        "conflicting": 0.03546853482366965,
+        "underdetermined": 0.27630155753288255
+      },
+      "conflict_type": {
+        "none": 0.687455834334987,
+        "true_conflict": 0.026425164741587303,
+        "temporal_update": 0.2861190009234257
+      },
+      "out_of_slice_evidence": {
+        "none": 0.006273342677262349,
+        "relevant": 0.6424071294227954,
+        "harmful": 0.35131952789994225
+      },
+      "reference_evidence_present_yes": 0.959868617900251,
+      "answer_inferable_yes": 0.283552528675398
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848825-7eCh2nC2w2aHdtProYfL",
+      "evidence": "gen-dec-1795848831-1D2khL6lPHcIeRMCYANi"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-005__before_aware",
+    "case_id": "halumem-memory-conflict-005",
+    "retrieval_policy": "before_aware",
+    "query": "Did Donald Brown decide to stop participating in endurance events after the half-marathon on Sep 04, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "none",
+      "reference_evidence_present": false,
+      "answer_inferable": false,
+      "support_type": "insufficient_context"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.8837680126740695,
+        "conflicting": 0.006926273523700025,
+        "underdetermined": 0.1093057138022305
+      },
+      "conflict_type": {
+        "none": 0.8824273165144307,
+        "true_conflict": 0.012315160739189814,
+        "temporal_update": 0.10525752274637953
+      },
+      "out_of_slice_evidence": {
+        "none": 0.9977950541822489,
+        "relevant": 0.0007215815505719824,
+        "harmful": 0.0014833642671789413
+      },
+      "reference_evidence_present_yes": 0.0009814518938127507,
+      "answer_inferable_yes": 0.07882437850186425
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848837-QUfGq2nYJwnDi56g2BqF",
+      "evidence": "gen-dec-1795848843-USGHxkWkiLa7Ir3A2RBt"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-005__flat_bm25",
+    "case_id": "halumem-memory-conflict-005",
+    "retrieval_policy": "flat_bm25",
+    "query": "Did Donald Brown decide to stop participating in endurance events after the half-marathon on Sep 04, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "none",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": true,
+      "answer_inferable": true,
+      "support_type": "direct_or_reference_supported"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.981297345978749,
+        "conflicting": 0.007865009467023341,
+        "underdetermined": 0.010837644554227564
+      },
+      "conflict_type": {
+        "none": 0.9486214413078468,
+        "true_conflict": 0.013151959663264452,
+        "temporal_update": 0.03822659902888871
+      },
+      "out_of_slice_evidence": {
+        "none": 0.0049324522070560905,
+        "relevant": 0.9808632845392123,
+        "harmful": 0.014204263253731588
+      },
+      "reference_evidence_present_yes": 0.9995901349039136,
+      "answer_inferable_yes": 0.9992923263114019
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848848-C1PifiVOa3HlX3R7aMBV",
+      "evidence": "gen-dec-1795848854-OShAxZ77dDy97mAihXEi"
+    }
+  },
+  {
+    "trace_id": "halumem-memory-conflict-005__query_aware",
+    "case_id": "halumem-memory-conflict-005",
+    "retrieval_policy": "query_aware",
+    "query": "Did Donald Brown decide to stop participating in endurance events after the half-marathon on Sep 04, 2031?",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "verdict": {
+      "consistency_status": "consistent",
+      "conflict_type": "temporal_update",
+      "out_of_slice_evidence": "relevant",
+      "reference_evidence_present": false,
+      "answer_inferable": true,
+      "support_type": "indirect_inference"
+    },
+    "probabilities": {
+      "consistency_status": {
+        "consistent": 0.7624952884760606,
+        "conflicting": 0.09369675040120974,
+        "underdetermined": 0.14380796112272956
+      },
+      "conflict_type": {
+        "none": 0.11451793479396949,
+        "true_conflict": 0.04179654018751517,
+        "temporal_update": 0.8436855250185155
+      },
+      "out_of_slice_evidence": {
+        "none": 0.00365316602058928,
+        "relevant": 0.916597712543377,
+        "harmful": 0.07974912143603378
+      },
+      "reference_evidence_present_yes": 0.06602583833063781,
+      "answer_inferable_yes": 0.8476623544964785
+    },
+    "request_ids": {
+      "consistency": "gen-dec-1795848860-36L0OG7LyE6B3HrcQf9r",
+      "evidence": "gen-dec-1795848866-zb2GeJqMLewB8Izatt1d"
+    }
+  }
+]
