@@ -1,0 +1,75 @@
+diff --git a/changelog/9782.bugfix.rst b/changelog/9782.bugfix.rst
+new file mode 100644
+index 0000000..f78cdf9
+--- /dev/null
++++ b/changelog/9782.bugfix.rst
+@@ -0,0 +1,6 @@
++:issue:`9782`: Fixed a regression in pytest 7.0 where
++:meth:`caplog.get_records <pytest.LogCaptureFixture.get_records>` would get out of
++sync with :attr:`caplog.records <pytest.LogCaptureFixture.records>` after
++:meth:`caplog.clear <pytest.LogCaptureFixture.clear>` was called: the records
++returned by ``get_records()`` would no longer be cleared, nor updated with new
++records.
+diff --git a/src/_pytest/logging.py b/src/_pytest/logging.py
+index a4f4214..d626df5 100644
+--- a/src/_pytest/logging.py
++++ b/src/_pytest/logging.py
+@@ -345,6 +345,17 @@ class LogCaptureHandler(logging_StreamHandler):
+         self.records = []
+         self.stream = StringIO()
+ 
++    def clear(self) -> None:
++        """Clear the log records and the captured log text in-place.
++
++        This keeps the same ``records`` list object, so references to it (as
++        stored by ``caplog.get_records()``) stay in sync after a reset, unlike
++        :meth:`reset` which replaces the list.
++        """
++        self.records.clear()
++        self.stream.seek(0)
++        self.stream.truncate()
++
+     def handleError(self, record: logging.LogRecord) -> None:
+         if logging.raiseExceptions:
+             # Fail the test if the log message is bad (emit failed).
+@@ -440,7 +451,7 @@ class LogCaptureFixture:
+ 
+     def clear(self) -> None:
+         """Reset the list of log records and the captured log text."""
+-        self.handler.reset()
++        self.handler.clear()
+ 
+     def set_level(self, level: Union[int, str], logger: Optional[str] = None) -> None:
+         """Set the level of a logger for the duration of a test.
+diff --git a/testing/logging/test_fixture.py b/testing/logging/test_fixture.py
+index bcb20de..81a3982 100644
+--- a/testing/logging/test_fixture.py
++++ b/testing/logging/test_fixture.py
+@@ -151,6 +151,27 @@ def test_clear(caplog):
+     assert not caplog.text
+ 
+ 
++def test_clear_and_get_records(caplog: pytest.LogCaptureFixture) -> None:
++    """caplog.clear() should keep caplog.get_records() in sync with caplog.records.
++
++    Regression test for #9782.
++    """
++    caplog.set_level(logging.INFO)
++    assert caplog.get_records("call") == caplog.records
++
++    logger.info("before clear")
++    assert [x.message for x in caplog.get_records("call")] == ["before clear"]
++    assert caplog.get_records("call") == caplog.records
++
++    caplog.clear()
++    assert not caplog.get_records("call")
++    assert caplog.get_records("call") == caplog.records
++
++    logger.info("after clear")
++    assert [x.message for x in caplog.get_records("call")] == ["after clear"]
++    assert caplog.get_records("call") == caplog.records
++
++
+ @pytest.fixture
+ def logging_during_setup_and_teardown(caplog):
+     caplog.set_level("INFO")

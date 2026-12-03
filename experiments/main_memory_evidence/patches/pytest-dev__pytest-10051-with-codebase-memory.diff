@@ -1,0 +1,65 @@
+diff --git a/changelog/10081.bugfix.rst b/changelog/10081.bugfix.rst
+new file mode 100644
+index 0000000..162a458
+--- /dev/null
++++ b/changelog/10081.bugfix.rst
+@@ -0,0 +1 @@
++:issue:`10081`: Fixed ``caplog.clear()`` leaving ``caplog.get_records()`` desynchronized from ``caplog.records``: after calling ``caplog.clear()``, both now stay consistent and continue to receive new records.
+diff --git a/src/_pytest/logging.py b/src/_pytest/logging.py
+index a4f4214..a50d14c 100644
+--- a/src/_pytest/logging.py
++++ b/src/_pytest/logging.py
+@@ -345,6 +345,16 @@ class LogCaptureHandler(logging_StreamHandler):
+         self.records = []
+         self.stream = StringIO()
+ 
++    def clear(self) -> None:
++        """Reset the list of log records and the captured log text.
++
++        Contrary to :meth:`reset`, the ``records`` list is cleared in
++        place, so references to it (like those kept by
++        :meth:`LogCaptureFixture.get_records`) remain in sync.
++        """
++        self.records.clear()
++        self.stream = StringIO()
++
+     def handleError(self, record: logging.LogRecord) -> None:
+         if logging.raiseExceptions:
+             # Fail the test if the log message is bad (emit failed).
+@@ -440,7 +450,7 @@ class LogCaptureFixture:
+ 
+     def clear(self) -> None:
+         """Reset the list of log records and the captured log text."""
+-        self.handler.reset()
++        self.handler.clear()
+ 
+     def set_level(self, level: Union[int, str], logger: Optional[str] = None) -> None:
+         """Set the level of a logger for the duration of a test.
+diff --git a/testing/logging/test_fixture.py b/testing/logging/test_fixture.py
+index bcb20de..14b77e9 100644
+--- a/testing/logging/test_fixture.py
++++ b/testing/logging/test_fixture.py
+@@ -151,6 +151,23 @@ def test_clear(caplog):
+     assert not caplog.text
+ 
+ 
++def test_clear_stays_in_sync_with_get_records(caplog) -> None:
++    """Regression test for #10081: caplog.clear() must keep caplog.get_records()
++    in sync with caplog.records."""
++    caplog.set_level(logging.INFO)
++
++    def verify_consistency() -> None:
++        assert caplog.get_records("call") == caplog.records
++
++    verify_consistency()
++    logger.warning("test")
++    verify_consistency()
++    caplog.clear()
++    verify_consistency()
++    logger.warning("another test")
++    assert caplog.get_records("call") == caplog.records
++
++
+ @pytest.fixture
+ def logging_during_setup_and_teardown(caplog):
+     caplog.set_level("INFO")

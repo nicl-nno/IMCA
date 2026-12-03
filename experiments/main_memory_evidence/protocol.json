@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "benchmark": "SWE-bench Verified",
+  "model": "zai-coding-plan/glm-5.3-flash",
+  "client": "OpenCode 1.3.5",
+  "evaluator": "SWE-bench 4.1.0",
+  "conditions": [
+    "without-memory",
+    "with-imca",
+    "with-codebase-memory"
+  ],
+  "task_order": [
+    "psf__requests-1921",
+    "pytest-dev__pytest-10051",
+    "sphinx-doc__sphinx-8721",
+    "psf__requests-1766",
+    "pytest-dev__pytest-5809",
+    "sphinx-doc__sphinx-7462"
+  ],
+  "attempts_per_task_and_condition": 1,
+  "maximum_model_forwards": 360,
+  "per_attempt_limits": {
+    "model_forwards": 20,
+    "wall_seconds": 900,
+    "client_steps": 21,
+    "output_tokens": 8192,
+    "context_tokens": 32768,
+    "request_spacing_seconds": 30
+  },
+  "selection": {
+    "seed": 731029,
+    "rule": "Two new instance IDs per repository; all earlier experimental tasks excluded; metadata-only selection",
+    "scope": "Task-level separation within repositories already used for development",
+    "benchmark_sha256": "a45b1fe4e2f0c8390b2b2938ac83e92ed5979000856808f3679c07812e9e6dcd"
+  },
+  "condition_order": {
+    "psf__requests-1921": [
+      "without-memory",
+      "with-codebase-memory",
+      "with-imca"
+    ],
+    "pytest-dev__pytest-10051": [
+      "with-imca",
+      "without-memory",
+      "with-codebase-memory"
+    ],
+    "sphinx-doc__sphinx-8721": [
+      "without-memory",
+      "with-imca",
+      "with-codebase-memory"
+    ],
+    "psf__requests-1766": [
+      "with-codebase-memory",
+      "without-memory",
+      "with-imca"
+    ],
+    "pytest-dev__pytest-5809": [
+      "with-imca",
+      "with-codebase-memory",
+      "without-memory"
+    ],
+    "sphinx-doc__sphinx-7462": [
+      "with-codebase-memory",
+      "with-imca",
+      "without-memory"
+    ]
+  },
+  "memory": {
+    "access": "Optional; frozen starting-source snapshots",
+    "imca": "Structural retrieval with BM25 fallback; no dense channel",
+    "imca_source_commit": "f2ba7ea95ff831acbd53317699a88a3ac23ef3e2",
+    "imca_modules_sha256": {
+      "code_search.py": "43c2ddb1af69fcca5ebe2659a02aae94820e6ed1f283e5de6ae6f03c85fac25d",
+      "code_structural_memory.py": "8b5620969960dca8d0e3d7ea025ce0cc9f4f0bdaf1b95fef49512ae6a66d3b89"
+    },
+    "codebase_memory": "Native codebase-memory-mcp 0.12.1 fast mode; semantic indexing disabled",
+    "codebase_memory_binary_sha256": "39f6a789cd858d7428561ac5afaefb9a47b018dcba0ad6fa41ae71a45e0ed656"
+  },
+  "runtime": {
+    "cpus": 2,
+    "memory_gib": 3,
+    "network": "none",
+    "host_mounts": false,
+    "tracked_source": "Exact benchmark base restored before every condition",
+    "project_python": "3.9"
+  },
+  "evaluation": {
+    "all_outputs_frozen_before_benchmark_test_data_access": true,
+    "test_lists": "Original FAIL_TO_PASS and PASS_TO_PASS labels; all expected statuses required",
+    "runtime_adapter": "Pinned source imports and project Python 3.9; installed dependencies; python -m pytest on canonical selected test files",
+    "requests_fixture": "Identical local HTTP/HTTPS HTTPbin fixture for original and patched source; one hardcoded external-host test remains unavailable",
+    "unicode_output": "Two original-source checks repeated with host Python UTF-8 output; completed scores retained; no repair attempts repeated"
+  },
+  "runner_sha256": "1a95d19a24a560e0e740da058a612297247d6820d25a50a33821e00a94318516",
+  "score_matrix_sha256": "e6a42e520a7575907c67390224aff2714da9f760bd91480e41cff67295fe9884",
+  "tasks": {
+    "psf__requests-1921": {
+      "repo": "psf/requests",
+      "base_commit": "3c88e520da24ae6f736929a750876e7654accc3d",
+      "base_tree": "cf441cdcaa76806a078893bffa79922351a92b0a",
+      "image": "swebench/sweb.eval.x86_64.psf_1776_requests-1921@sha256:72b679c2808373de18df1a8a48404370c03a2c929fd63361b08f0872d01174b2",
+      "common_python_files": 72,
+      "prompt": "prompts/psf__requests-1921.txt",
+      "prompt_sha256": "d666b3e66e5fb02e61b896927c6ac6eb27867b76377bf155a58d66bcd0c12058",
+      "test_patch_sha256": "a9542a0223dcb934125f74642468fb69c5cae8d5fa1602279a3745862db6252d",
+      "license": "licenses/psf__requests-1921-LICENSE.txt"
+    },
+    "pytest-dev__pytest-10051": {
+      "repo": "pytest-dev/pytest",
+      "base_commit": "aa55975c7d3f6c9f6d7f68accc41bb7cadf0eb9a",
+      "base_tree": "44ae101b4de350f1929bc81530578c86e1ff760e",
+      "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-10051@sha256:e44f9e532acb710b07626a0b927addd9ee24adf5abb554e25af149a7ab19cf9f",
+      "common_python_files": 66,
+      "prompt": "prompts/pytest-dev__pytest-10051.txt",
+      "prompt_sha256": "6fb3e6ca674ba3124d7b5d461878c089524468a493f62b32d14f902723542b95",
+      "test_patch_sha256": "c25a4ee0d66c1dc4c219f3bd54a0f9b7a9d96513d2d3a42cecb050b7182f3557",
+      "license": "licenses/pytest-dev__pytest-10051-LICENSE.txt"
+    },
+    "sphinx-doc__sphinx-8721": {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "82ef497a8c88f0f6e50d84520e7276bfbf65025d",
+      "base_tree": "b0a7f24a7236021c447d82fc82d19c0bcdce3536",
+      "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8721@sha256:71a0a1a008928d845e778a90977f86b700c6346453bcb5fbe5141de8bbbf820b",
+      "common_python_files": 183,
+      "prompt": "prompts/sphinx-doc__sphinx-8721.txt",
+      "prompt_sha256": "3d2f5151147460bc4e55eced032ed470a79b3e301d7112c34e96baaece4811e9",
+      "test_patch_sha256": "58f6ddb683f14cee7ab55e9c33a32dd141d2fffb5f8f366d0a3037f214b67227",
+      "license": "licenses/sphinx-doc__sphinx-8721-LICENSE.txt"
+    },
+    "psf__requests-1766": {
+      "repo": "psf/requests",
+      "base_commit": "847735553aeda6e6633f2b32e14ba14ba86887a4",
+      "base_tree": "98a2015e490c333e2c7dfd25d19ab1507203478d",
+      "image": "swebench/sweb.eval.x86_64.psf_1776_requests-1766@sha256:3a56b7500100dfd495ff45d09196597fad0a4f8937d0ab7430c648c5002545df",
+      "common_python_files": 72,
+      "prompt": "prompts/psf__requests-1766.txt",
+      "prompt_sha256": "4dcb0557db5fdcfd34dab085118520a3c18f15745a1db39d92811d49c91310c6",
+      "test_patch_sha256": "8104cc2c46abb076affea41d2f19d40a908fbc696aee3115dfffc5b0354662b4",
+      "license": "licenses/psf__requests-1766-LICENSE.txt"
+    },
+    "pytest-dev__pytest-5809": {
+      "repo": "pytest-dev/pytest",
+      "base_commit": "8aba863a634f40560e25055d179220f0eefabe9a",
+      "base_tree": "c079ecfcaf315d35daaddfb0a32e07c9247349d5",
+      "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5809@sha256:fbe0fd2a8794df1e5502fd0b2c82a98fe0a6a51f39414c2c38bb69a0b3c405b9",
+      "common_python_files": 56,
+      "prompt": "prompts/pytest-dev__pytest-5809.txt",
+      "prompt_sha256": "d92e69f027c912aa15ffc2db4545c3fcb1a59645ffd4476882afae69be7be10e",
+      "test_patch_sha256": "901d551b0f8a9fb05e3d5440019347ed4d20985a3c898f97210c628504fcfe09",
+      "license": "licenses/pytest-dev__pytest-5809-LICENSE.txt"
+    },
+    "sphinx-doc__sphinx-7462": {
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "b3e26a6c851133b82b50f4b68b53692076574d13",
+      "base_tree": "86472799147a8b0f109293114bee67dd2f9c02e8",
+      "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7462@sha256:f253f2f59251a79ad044a4d84b461f4be0be10eb6ff53279a83d142616377c7e",
+      "common_python_files": 181,
+      "prompt": "prompts/sphinx-doc__sphinx-7462.txt",
+      "prompt_sha256": "887df6fdc8b897fadbbdb9d0fe99a7ef80626c185dc238bb2853d5ec877c126a",
+      "test_patch_sha256": "1745f2e0dfab31c3d3e871d528b1847969758b3aa457a5aa0145b50f647d29e1",
+      "license": "licenses/sphinx-doc__sphinx-7462-LICENSE.txt"
+    }
+  }
+}

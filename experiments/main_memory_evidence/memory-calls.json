@@ -1,0 +1,568 @@
+{
+  "schema_version": 1,
+  "source_paths": "Repository-relative; host prefixes removed from native excerpt paths",
+  "calls": [
+    {
+      "task": "psf__requests-1921",
+      "condition": "with-imca",
+      "ordinal": 1,
+      "tool": "search",
+      "arguments": {
+        "question": "Where are session headers merged with request headers before sending?"
+      },
+      "observation": {
+        "route": "bm25_fallback",
+        "fallback": true,
+        "candidates": 200,
+        "returned": 5,
+        "results": [
+          {
+            "id": "scip-python python requests 3c88e520da24ae6f736929a750876e7654accc3d `requests.sessions`/Session#__exit__().",
+            "source": "requests/sessions.py",
+            "definition_line": 257
+          },
+          {
+            "id": "scip-python python requests 3c88e520da24ae6f736929a750876e7654accc3d `requests.sessions`/Session#__exit__().(args)",
+            "source": "requests/sessions.py",
+            "definition_line": 257
+          },
+          {
+            "id": "scip-python python requests 3c88e520da24ae6f736929a750876e7654accc3d `requests.sessions`/Session#__exit__().(self)",
+            "source": "requests/sessions.py",
+            "definition_line": 257
+          },
+          {
+            "id": "scip-python python requests 3c88e520da24ae6f736929a750876e7654accc3d `requests.sessions`/Session#prepare_request().",
+            "source": "requests/sessions.py",
+            "definition_line": 260
+          },
+          {
+            "id": "scip-python python requests 3c88e520da24ae6f736929a750876e7654accc3d `requests.sessions`/Session#prepare_request().(request)",
+            "source": "requests/sessions.py",
+            "definition_line": 260
+          }
+        ]
+      }
+    },
+    {
+      "task": "psf__requests-1921",
+      "condition": "with-codebase-memory",
+      "ordinal": 1,
+      "tool": "search_graph",
+      "arguments": {
+        "query": "prepare_headers merged_header_items headers None"
+      },
+      "observation": {
+        "cols": [
+          "qn",
+          "label",
+          "file",
+          "lines",
+          "rank"
+        ],
+        "rows": [
+          [
+            "main-psf-requests-1921.requests.models.PreparedRequest.prepare_headers",
+            "Method",
+            "requests/models.py",
+            "390-396",
+            -26.585067652165996
+          ],
+          [
+            "main-psf-requests-1921.requests.utils.default_headers",
+            "Function",
+            "requests/utils.py",
+            "548-553",
+            -16.047477067141823
+          ],
+          [
+            "main-psf-requests-1921.requests.cookies.MockRequest.get_new_headers",
+            "Method",
+            "requests/cookies.py",
+            "77-78",
+            -15.848306042698614
+          ],
+          [
+            "main-psf-requests-1921.requests.packages.urllib3.fields.RequestField.render_headers",
+            "Method",
+            "requests/packages/urllib3/fields.py",
+            "142-159",
+            -15.63416691100883
+          ],
+          [
+            "main-psf-requests-1921.requests.packages.urllib3.poolmanager.ProxyManager._set_proxy_headers",
+            "Method",
+            "requests/packages/urllib3/poolmanager.py",
+            "228-241",
+            -15.364698111798415
+          ]
+        ],
+        "returned": 5,
+        "total": 41,
+        "search_mode": "bm25"
+      }
+    },
+    {
+      "task": "pytest-dev__pytest-10051",
+      "condition": "with-codebase-memory",
+      "ordinal": 1,
+      "tool": "search_graph",
+      "arguments": {
+        "file_pattern": "*logging.py*",
+        "limit": 5,
+        "query": "caplog clear records get_records"
+      },
+      "observation": {
+        "cols": [
+          "qn",
+          "label",
+          "file",
+          "lines",
+          "rank"
+        ],
+        "rows": [
+          [
+            "main-pytest-dev-pytest-10051.src._pytest.logging.LogCaptureFixture.get_records",
+            "Method",
+            "src/_pytest/logging.py",
+            "388-399",
+            -26.582611135612247
+          ],
+          [
+            "main-pytest-dev-pytest-10051.src._pytest.logging.caplog",
+            "Function",
+            "src/_pytest/logging.py",
+            "487-500",
+            -23.794865417081073
+          ],
+          [
+            "main-pytest-dev-pytest-10051.src._pytest.logging.LogCaptureFixture.clear",
+            "Method",
+            "src/_pytest/logging.py",
+            "441-443",
+            -21.98748188642392
+          ],
+          [
+            "main-pytest-dev-pytest-10051.src._pytest.logging.LogCaptureFixture.records",
+            "Method",
+            "src/_pytest/logging.py",
+            "407-409",
+            -19.031354725893106
+          ],
+          [
+            "main-pytest-dev-pytest-10051.src._pytest.logging.LogCaptureHandler.emit",
+            "Method",
+            "src/_pytest/logging.py",
+            "339-342",
+            -12.379398512632077
+          ]
+        ],
+        "returned": 5,
+        "total": 8,
+        "search_mode": "bm25"
+      }
+    },
+    {
+      "task": "pytest-dev__pytest-10051",
+      "condition": "with-codebase-memory",
+      "ordinal": 2,
+      "tool": "get_code_snippet",
+      "arguments": {
+        "qualified_name": "main-pytest-dev-pytest-10051.src._pytest.logging.LogCaptureHandler.reset"
+      },
+      "observation": {
+        "qualified_name": "main-pytest-dev-pytest-10051.src._pytest.logging.LogCaptureHandler.reset",
+        "file_path": "src/_pytest/logging.py",
+        "start_line": 344,
+        "end_line": 346,
+        "source_mode": "full",
+        "response_sha256": "b84731783e2002c8ab470e6815e20d22c18264d7e96aeda855686918a2c8a040"
+      }
+    },
+    {
+      "task": "pytest-dev__pytest-10051",
+      "condition": "with-codebase-memory",
+      "ordinal": 3,
+      "tool": "get_code_snippet",
+      "arguments": {
+        "qualified_name": "main-pytest-dev-pytest-10051.src._pytest.logging.LogCaptureFixture.clear"
+      },
+      "observation": {
+        "qualified_name": "main-pytest-dev-pytest-10051.src._pytest.logging.LogCaptureFixture.clear",
+        "file_path": "src/_pytest/logging.py",
+        "start_line": 441,
+        "end_line": 443,
+        "source_mode": "full",
+        "response_sha256": "2b1a7b75b9f6e5f2b7f0739b1d2d14b1563af759265afd3a6f893a9ad7eda6c3"
+      }
+    },
+    {
+      "task": "sphinx-doc__sphinx-8721",
+      "condition": "with-imca",
+      "ordinal": 1,
+      "tool": "search",
+      "arguments": {
+        "operation": "text",
+        "question": "viewcode_enable_epub configuration for viewcode extension epub pages"
+      },
+      "observation": {
+        "route": "bm25_fallback",
+        "fallback": true,
+        "candidates": 200,
+        "returned": 5,
+        "results": [
+          {
+            "id": "scip-python python sphinx 82ef497a8c88f0f6e50d84520e7276bfbf65025d `sphinx.ext.viewcode`/setup().",
+            "source": "sphinx/ext/viewcode.py",
+            "definition_line": 279
+          },
+          {
+            "id": "scip-python python sphinx 82ef497a8c88f0f6e50d84520e7276bfbf65025d `sphinx.ext.viewcode`/setup().(app)",
+            "source": "sphinx/ext/viewcode.py",
+            "definition_line": 279
+          },
+          {
+            "id": "scip-python python sphinx 82ef497a8c88f0f6e50d84520e7276bfbf65025d `sphinx.ext.viewcode`/doctree_read().",
+            "source": "sphinx/ext/viewcode.py",
+            "definition_line": 53
+          },
+          {
+            "id": "scip-python python sphinx 82ef497a8c88f0f6e50d84520e7276bfbf65025d `sphinx.ext.viewcode`/doctree_read().(app)",
+            "source": "sphinx/ext/viewcode.py",
+            "definition_line": 53
+          },
+          {
+            "id": "scip-python python sphinx 82ef497a8c88f0f6e50d84520e7276bfbf65025d `sphinx.ext.viewcode`/doctree_read().(doctree)",
+            "source": "sphinx/ext/viewcode.py",
+            "definition_line": 53
+          }
+        ]
+      }
+    },
+    {
+      "task": "sphinx-doc__sphinx-8721",
+      "condition": "with-codebase-memory",
+      "ordinal": 1,
+      "tool": "get_file_outline",
+      "arguments": {
+        "file_path": "sphinx/ext/viewcode.py"
+      },
+      "observation": {
+        "file_path": "sphinx/ext/viewcode.py",
+        "response_sha256": "e8b12e2896c87c627e83709072428d8389f6173843f53f5d420c02f0f369a6e5"
+      }
+    },
+    {
+      "task": "psf__requests-1766",
+      "condition": "with-codebase-memory",
+      "ordinal": 1,
+      "tool": "search_graph",
+      "arguments": {
+        "limit": 5,
+        "query": "qop digest auth build_digest_header"
+      },
+      "observation": {
+        "cols": [
+          "qn",
+          "label",
+          "file",
+          "lines",
+          "rank"
+        ],
+        "rows": [
+          [
+            "main-psf-requests-1766.requests.auth.HTTPDigestAuth.build_digest_header",
+            "Method",
+            "requests/auth.py",
+            "68-149",
+            -34.90610486581477
+          ],
+          [
+            "main-psf-requests-1766.requests.auth.HTTPDigestAuth.handle_401",
+            "Method",
+            "requests/auth.py",
+            "151-183",
+            -17.58889694977683
+          ],
+          [
+            "main-psf-requests-1766.requests.auth.HTTPDigestAuth",
+            "Class",
+            "requests/auth.py",
+            "58-194",
+            -17.092855206150308
+          ],
+          [
+            "main-psf-requests-1766.requests.auth._basic_auth_str",
+            "Function",
+            "requests/auth.py",
+            "27-30",
+            -16.633847136394095
+          ],
+          [
+            "main-psf-requests-1766.requests.models.PreparedRequest.prepare_auth",
+            "Method",
+            "requests/models.py",
+            "451-471",
+            -16.060170774381433
+          ]
+        ],
+        "returned": 5,
+        "total": 21,
+        "search_mode": "bm25"
+      }
+    },
+    {
+      "task": "psf__requests-1766",
+      "condition": "with-codebase-memory",
+      "ordinal": 2,
+      "tool": "get_code_snippet",
+      "arguments": {
+        "qualified_name": "main-psf-requests-1766.requests.auth.HTTPDigestAuth.build_digest_header"
+      },
+      "observation": {
+        "qualified_name": "main-psf-requests-1766.requests.auth.HTTPDigestAuth.build_digest_header",
+        "file_path": "requests/auth.py",
+        "start_line": 68,
+        "end_line": 107,
+        "source_mode": "full",
+        "response_sha256": "837de28a8d9be31aea80ff5e61025db528e5335524813468ccc51eb64da62c38"
+      }
+    },
+    {
+      "task": "psf__requests-1766",
+      "condition": "with-codebase-memory",
+      "ordinal": 3,
+      "tool": "get_code_snippet",
+      "arguments": {
+        "qualified_name": "main-psf-requests-1766.requests.auth.HTTPDigestAuth.build_digest_header",
+        "source_mode": "outline"
+      },
+      "observation": {
+        "qualified_name": "main-psf-requests-1766.requests.auth.HTTPDigestAuth.build_digest_header",
+        "file_path": "requests/auth.py",
+        "start_line": 68,
+        "end_line": 149,
+        "source_mode": "outline",
+        "response_sha256": "9cdba91121a42c9cfb6ffc7df8b28d2d1ced01d0d622c9c0033051d275935479"
+      }
+    },
+    {
+      "task": "pytest-dev__pytest-5809",
+      "condition": "with-imca",
+      "ordinal": 1,
+      "tool": "search",
+      "arguments": {
+        "question": "pastebin create_new_paste lexer python3"
+      },
+      "observation": {
+        "route": "bm25_fallback",
+        "fallback": true,
+        "candidates": 200,
+        "returned": 5,
+        "results": [
+          {
+            "id": "scip-python python pytest 8aba863a634f40560e25055d179220f0eefabe9a `src._pytest.pastebin`/create_new_paste().",
+            "source": "src/_pytest/pastebin.py",
+            "definition_line": 65
+          },
+          {
+            "id": "scip-python python pytest 8aba863a634f40560e25055d179220f0eefabe9a `src._pytest.pastebin`/create_new_paste().(contents)",
+            "source": "src/_pytest/pastebin.py",
+            "definition_line": 65
+          },
+          {
+            "id": "scip-python python pytest 8aba863a634f40560e25055d179220f0eefabe9a `src._pytest.pastebin`/pytest_unconfigure().",
+            "source": "src/_pytest/pastebin.py",
+            "definition_line": 49
+          },
+          {
+            "id": "scip-python python pytest 8aba863a634f40560e25055d179220f0eefabe9a `src._pytest.pastebin`/pytest_unconfigure().(config)",
+            "source": "src/_pytest/pastebin.py",
+            "definition_line": 49
+          },
+          {
+            "id": "scip-python python pytest 8aba863a634f40560e25055d179220f0eefabe9a `src._pytest.pastebin`/pytest_configure().tee_write().",
+            "source": "src/_pytest/pastebin.py",
+            "definition_line": 40
+          }
+        ]
+      }
+    },
+    {
+      "task": "pytest-dev__pytest-5809",
+      "condition": "with-codebase-memory",
+      "ordinal": 1,
+      "tool": "search_graph",
+      "arguments": {
+        "file_pattern": "pastebin.py",
+        "limit": 5,
+        "query": "pastebin lexer python3 create_new_paste"
+      },
+      "observation": {
+        "cols": [
+          "qn",
+          "label",
+          "file",
+          "lines",
+          "rank"
+        ],
+        "rows": [
+          [
+            "main-pytest-dev-pytest-5809.src._pytest.pastebin.create_new_paste",
+            "Function",
+            "src/_pytest/pastebin.py",
+            "65-91",
+            -26.711113664782577
+          ],
+          [
+            "main-pytest-dev-pytest-5809.src._pytest.pastebin.pytest_addoption",
+            "Function",
+            "src/_pytest/pastebin.py",
+            "15-25",
+            -18.345822486959687
+          ],
+          [
+            "main-pytest-dev-pytest-5809.src._pytest.pastebin.pytest_configure",
+            "Function",
+            "src/_pytest/pastebin.py",
+            "29-46",
+            -18.345822486959687
+          ],
+          [
+            "main-pytest-dev-pytest-5809.src._pytest.pastebin.pytest_unconfigure",
+            "Function",
+            "src/_pytest/pastebin.py",
+            "49-62",
+            -18.345822486959687
+          ],
+          [
+            "main-pytest-dev-pytest-5809.src._pytest.pastebin.pytest_terminal_summary",
+            "Function",
+            "src/_pytest/pastebin.py",
+            "94-114",
+            -18.093153207455572
+          ]
+        ],
+        "returned": 5,
+        "total": 6,
+        "search_mode": "bm25"
+      }
+    },
+    {
+      "task": "sphinx-doc__sphinx-7462",
+      "condition": "with-codebase-memory",
+      "ordinal": 1,
+      "tool": "search_graph",
+      "arguments": {
+        "query": "unparse empty tuple type annotation IndexError pop from empty list"
+      },
+      "observation": {
+        "cols": [
+          "qn",
+          "label",
+          "file",
+          "lines",
+          "rank"
+        ],
+        "rows": [
+          [
+            "builtins.list.pop",
+            "Method",
+            "<python-builtins>",
+            "1-1",
+            -28.798521243976822
+          ],
+          [
+            "main-sphinx-doc-sphinx-7462.sphinx.cmd.quickstart.allow_empty",
+            "Function",
+            "sphinx/cmd/quickstart.py",
+            "104-105",
+            -28.44363576922292
+          ],
+          [
+            "main-sphinx-doc-sphinx-7462.sphinx.domains.cpp.Symbol._fill_empty",
+            "Method",
+            "sphinx/domains/cpp.py",
+            "3753-3764",
+            -28.27170699008871
+          ],
+          [
+            "main-sphinx-doc-sphinx-7462.sphinx.domains.c.Symbol._fill_empty",
+            "Method",
+            "sphinx/domains/c.py",
+            "1411-1422",
+            -28.27170699008871
+          ],
+          [
+            "main-sphinx-doc-sphinx-7462.sphinx.ext.napoleon.docstring.GoogleDocstring._consume_empty",
+            "Method",
+            "sphinx/ext/napoleon/docstring.py",
+            "218-224",
+            -27.937289596480678
+          ]
+        ],
+        "returned": 5,
+        "total": 408,
+        "search_mode": "bm25"
+      }
+    },
+    {
+      "task": "sphinx-doc__sphinx-7462",
+      "condition": "with-codebase-memory",
+      "ordinal": 2,
+      "tool": "search_graph",
+      "arguments": {
+        "query": "pseudo class unparse type annotation display"
+      },
+      "observation": {
+        "cols": [
+          "qn",
+          "label",
+          "file",
+          "lines",
+          "rank"
+        ],
+        "rows": [
+          [
+            "main-sphinx-doc-sphinx-7462.sphinx.domains.cpp.CPPObject.display_object_type",
+            "Method",
+            "sphinx/domains/cpp.py",
+            "6639-6640",
+            -25.328809139814922
+          ],
+          [
+            "main-sphinx-doc-sphinx-7462.sphinx.domains.cpp.CPPClassObject.display_object_type",
+            "Method",
+            "sphinx/domains/cpp.py",
+            "6762-6765",
+            -25.328809139814922
+          ],
+          [
+            "main-sphinx-doc-sphinx-7462.sphinx.domains.c.CObject.display_object_type",
+            "Method",
+            "sphinx/domains/c.py",
+            "3056-3057",
+            -25.328809139814922
+          ],
+          [
+            "main-sphinx-doc-sphinx-7462.sphinx.domains.c.CMemberObject.display_object_type",
+            "Method",
+            "sphinx/domains/c.py",
+            "3147-3150",
+            -25.328809139814922
+          ],
+          [
+            "main-sphinx-doc-sphinx-7462.sphinx.pycode.ast.unparse",
+            "Function",
+            "sphinx/pycode/ast.py",
+            "61-122",
+            -22.67598287927785
+          ]
+        ],
+        "returned": 5,
+        "total": 839,
+        "search_mode": "bm25"
+      }
+    }
+  ]
+}

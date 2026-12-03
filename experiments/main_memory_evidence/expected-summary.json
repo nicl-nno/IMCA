@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "benchmark": "SWE-bench Verified",
+  "tasks": 6,
+  "original_attempts": 18,
+  "model_forward_attempts": 229,
+  "conditions": {
+    "without-memory": {
+      "resolved": 4,
+      "model_forwards": 76,
+      "active_seconds": 2277.547,
+      "memory_used_attempts": 0,
+      "memory_tool_calls": 0,
+      "task_tool_calls": 79,
+      "request_limit_attempts": 2,
+      "prompt_tokens": 608492,
+      "completion_tokens": 25401,
+      "total_tokens": 633893,
+      "missing_usage_forwards": 0,
+      "mean_active_seconds": 379.591
+    },
+    "with-imca": {
+      "resolved": 4,
+      "model_forwards": 76,
+      "active_seconds": 2351.501,
+      "memory_used_attempts": 3,
+      "memory_tool_calls": 3,
+      "task_tool_calls": 77,
+      "request_limit_attempts": 2,
+      "prompt_tokens": 924112,
+      "completion_tokens": 33671,
+      "total_tokens": 957783,
+      "missing_usage_forwards": 0,
+      "mean_active_seconds": 391.917
+    },
+    "with-codebase-memory": {
+      "resolved": 4,
+      "model_forwards": 77,
+      "active_seconds": 2369.062,
+      "memory_used_attempts": 6,
+      "memory_tool_calls": 11,
+      "task_tool_calls": 73,
+      "request_limit_attempts": 0,
+      "prompt_tokens": 717561,
+      "completion_tokens": 27196,
+      "total_tokens": 744757,
+      "missing_usage_forwards": 0,
+      "mean_active_seconds": 394.844
+    }
+  },
+  "imca_vs_codebase_memory": {
+    "both_resolved": [
+      "pytest-dev__pytest-10051",
+      "sphinx-doc__sphinx-8721",
+      "psf__requests-1766",
+      "pytest-dev__pytest-5809"
+    ],
+    "imca_only_resolved": [],
+    "codebase_memory_only_resolved": [],
+    "neither_resolved": [
+      "psf__requests-1921",
+      "sphinx-doc__sphinx-7462"
+    ]
+  },
+  "all_three_outcomes_equal_tasks": [
+    "psf__requests-1921",
+    "pytest-dev__pytest-10051",
+    "sphinx-doc__sphinx-8721",
+    "psf__requests-1766",
+    "pytest-dev__pytest-5809",
+    "sphinx-doc__sphinx-7462"
+  ],
+  "task_results": [
+    {
+      "task": "psf__requests-1921",
+      "original_source_passed": false,
+      "required_tests": 6,
+      "preserved_tests": 107,
+      "required_already_passing_on_original": [
+        "test_requests.py::RequestsTestCase::test_DIGESTAUTH_WRONG_HTTP_401_GET",
+        "test_requests.py::RequestsTestCase::test_POSTBIN_GET_POST_FILES",
+        "test_requests.py::RequestsTestCase::test_basicauth_with_netrc",
+        "test_requests.py::RequestsTestCase::test_cookie_persists_via_api",
+        "test_requests.py::RequestsTestCase::test_uppercase_scheme_redirect"
+      ],
+      "preserved_failing_on_original": [
+        "test_requests.py::RequestsTestCase::test_pyopenssl_redirect"
+      ],
+      "conditions": {
+        "without-memory": {
+          "outcome": "unresolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 9,
+          "active_seconds": 251.422,
+          "memory_used": false,
+          "original_required_failures_fixed": [
+            "test_requests.py::RequestsTestCase::test_headers_on_session_with_None_are_not_sent"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-imca": {
+          "outcome": "unresolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 11,
+          "active_seconds": 314.875,
+          "memory_used": true,
+          "original_required_failures_fixed": [
+            "test_requests.py::RequestsTestCase::test_headers_on_session_with_None_are_not_sent"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-codebase-memory": {
+          "outcome": "unresolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 9,
+          "active_seconds": 249.859,
+          "memory_used": true,
+          "original_required_failures_fixed": [
+            "test_requests.py::RequestsTestCase::test_headers_on_session_with_None_are_not_sent"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        }
+      }
+    },
+    {
+      "task": "pytest-dev__pytest-10051",
+      "original_source_passed": false,
+      "required_tests": 1,
+      "preserved_tests": 15,
+      "required_already_passing_on_original": [],
+      "preserved_failing_on_original": [],
+      "conditions": {
+        "without-memory": {
+          "outcome": "resolved",
+          "runtime_outcome": "request_limit",
+          "model_forwards": 20,
+          "active_seconds": 647.953,
+          "memory_used": false,
+          "original_required_failures_fixed": [
+            "testing/logging/test_fixture.py::test_clear_for_call_stage"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-imca": {
+          "outcome": "resolved",
+          "runtime_outcome": "request_limit",
+          "model_forwards": 20,
+          "active_seconds": 716.891,
+          "memory_used": false,
+          "original_required_failures_fixed": [
+            "testing/logging/test_fixture.py::test_clear_for_call_stage"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-codebase-memory": {
+          "outcome": "resolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 19,
+          "active_seconds": 554.25,
+          "memory_used": true,
+          "original_required_failures_fixed": [
+            "testing/logging/test_fixture.py::test_clear_for_call_stage"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        }
+      }
+    },
+    {
+      "task": "sphinx-doc__sphinx-8721",
+      "original_source_passed": false,
+      "required_tests": 1,
+      "preserved_tests": 3,
+      "required_already_passing_on_original": [],
+      "preserved_failing_on_original": [],
+      "conditions": {
+        "without-memory": {
+          "outcome": "resolved",
+          "runtime_outcome": "request_limit",
+          "model_forwards": 20,
+          "active_seconds": 607.969,
+          "memory_used": false,
+          "original_required_failures_fixed": [
+            "tests/test_ext_viewcode.py::test_viewcode_epub_default"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-imca": {
+          "outcome": "resolved",
+          "runtime_outcome": "request_limit",
+          "model_forwards": 20,
+          "active_seconds": 610.766,
+          "memory_used": true,
+          "original_required_failures_fixed": [
+            "tests/test_ext_viewcode.py::test_viewcode_epub_default"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-codebase-memory": {
+          "outcome": "resolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 19,
+          "active_seconds": 702.156,
+          "memory_used": true,
+          "original_required_failures_fixed": [
+            "tests/test_ext_viewcode.py::test_viewcode_epub_default"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        }
+      }
+    },
+    {
+      "task": "psf__requests-1766",
+      "original_source_passed": false,
+      "required_tests": 6,
+      "preserved_tests": 79,
+      "required_already_passing_on_original": [
+        "test_requests.py::RequestsTestCase::test_HTTP_200_OK_GET_ALTERNATIVE",
+        "test_requests.py::RequestsTestCase::test_cookie_sent_on_redirect",
+        "test_requests.py::RequestsTestCase::test_custom_content_type",
+        "test_requests.py::RequestsTestCase::test_params_are_merged_case_sensitive",
+        "test_requests.py::RequestsTestCase::test_user_agent_transfers"
+      ],
+      "preserved_failing_on_original": [],
+      "conditions": {
+        "without-memory": {
+          "outcome": "resolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 9,
+          "active_seconds": 248.469,
+          "memory_used": false,
+          "original_required_failures_fixed": [
+            "test_requests.py::RequestsTestCase::test_DIGESTAUTH_QUOTES_QOP_VALUE"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-imca": {
+          "outcome": "resolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 8,
+          "active_seconds": 220.797,
+          "memory_used": false,
+          "original_required_failures_fixed": [
+            "test_requests.py::RequestsTestCase::test_DIGESTAUTH_QUOTES_QOP_VALUE"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-codebase-memory": {
+          "outcome": "resolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 13,
+          "active_seconds": 394.297,
+          "memory_used": true,
+          "original_required_failures_fixed": [
+            "test_requests.py::RequestsTestCase::test_DIGESTAUTH_QUOTES_QOP_VALUE"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        }
+      }
+    },
+    {
+      "task": "pytest-dev__pytest-5809",
+      "original_source_passed": false,
+      "required_tests": 1,
+      "preserved_tests": 3,
+      "required_already_passing_on_original": [],
+      "preserved_failing_on_original": [],
+      "conditions": {
+        "without-memory": {
+          "outcome": "resolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 9,
+          "active_seconds": 250.656,
+          "memory_used": false,
+          "original_required_failures_fixed": [
+            "testing/test_pastebin.py::TestPaste::test_create_new_paste"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-imca": {
+          "outcome": "resolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 8,
+          "active_seconds": 221.109,
+          "memory_used": true,
+          "original_required_failures_fixed": [
+            "testing/test_pastebin.py::TestPaste::test_create_new_paste"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        },
+        "with-codebase-memory": {
+          "outcome": "resolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 6,
+          "active_seconds": 157.703,
+          "memory_used": true,
+          "original_required_failures_fixed": [
+            "testing/test_pastebin.py::TestPaste::test_create_new_paste"
+          ],
+          "original_required_failures_remaining": [],
+          "new_expected_test_failures": []
+        }
+      }
+    },
+    {
+      "task": "sphinx-doc__sphinx-7462",
+      "original_source_passed": false,
+      "required_tests": 2,
+      "preserved_tests": 49,
+      "required_already_passing_on_original": [],
+      "preserved_failing_on_original": [],
+      "conditions": {
+        "without-memory": {
+          "outcome": "unresolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 9,
+          "active_seconds": 271.078,
+          "memory_used": false,
+          "original_required_failures_fixed": [],
+          "original_required_failures_remaining": [
+            "tests/test_domain_py.py::test_parse_annotation",
+            "tests/test_pycode_ast.py::test_unparse[()-()]"
+          ],
+          "new_expected_test_failures": []
+        },
+        "with-imca": {
+          "outcome": "unresolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 9,
+          "active_seconds": 267.063,
+          "memory_used": false,
+          "original_required_failures_fixed": [
+            "tests/test_domain_py.py::test_parse_annotation"
+          ],
+          "original_required_failures_remaining": [
+            "tests/test_pycode_ast.py::test_unparse[()-()]"
+          ],
+          "new_expected_test_failures": []
+        },
+        "with-codebase-memory": {
+          "outcome": "unresolved",
+          "runtime_outcome": "agent_finished",
+          "model_forwards": 11,
+          "active_seconds": 310.797,
+          "memory_used": true,
+          "original_required_failures_fixed": [],
+          "original_required_failures_remaining": [
+            "tests/test_domain_py.py::test_parse_annotation",
+            "tests/test_pycode_ast.py::test_unparse[()-()]"
+          ],
+          "new_expected_test_failures": []
+        }
+      }
+    }
+  ]
+}

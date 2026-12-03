@@ -1,0 +1,53 @@
+diff --git a/changelog/10081.bugfix.rst b/changelog/10081.bugfix.rst
+new file mode 100644
+index 0000000..88cf63a
+--- /dev/null
++++ b/changelog/10081.bugfix.rst
+@@ -0,0 +1 @@
++Fixed :meth:`caplog.get_records <pytest.LogCaptureFixture.get_records>` getting decoupled from :attr:`caplog.records <pytest.LogCaptureFixture.records>` when ``caplog.clear()`` is called.
+diff --git a/src/_pytest/logging.py b/src/_pytest/logging.py
+index a4f4214..17dbc9f 100644
+--- a/src/_pytest/logging.py
++++ b/src/_pytest/logging.py
+@@ -439,8 +439,14 @@ class LogCaptureFixture:
+         return [r.getMessage() for r in self.records]
+ 
+     def clear(self) -> None:
+-        """Reset the list of log records and the captured log text."""
+-        self.handler.reset()
++        """Reset the list of log records and the captured log text.
++
++        The records list is cleared in place so that it remains the same
++        object as the one stored in the item's stash (and thus returned by
++        :meth:`get_records`) instead of getting decoupled from it.
++        """
++        self.handler.records.clear()
++        self.handler.stream = StringIO()
+ 
+     def set_level(self, level: Union[int, str], logger: Optional[str] = None) -> None:
+         """Set the level of a logger for the duration of a test.
+diff --git a/testing/logging/test_fixture.py b/testing/logging/test_fixture.py
+index bcb20de..b649adf 100644
+--- a/testing/logging/test_fixture.py
++++ b/testing/logging/test_fixture.py
+@@ -172,6 +172,20 @@ def test_caplog_captures_for_all_stages(caplog, logging_during_setup_and_teardow
+     assert set(caplog._item.stash[caplog_records_key]) == {"setup", "call"}
+ 
+ 
++def test_clear_and_get_records(caplog):
++    def verify_consistency():
++        assert caplog.get_records("call") == caplog.records
++
++    verify_consistency()
++    logger.info("test")
++    verify_consistency()
++    caplog.clear()
++    verify_consistency()
++
++    logger.info("another test")
++    verify_consistency()
++
++
+ def test_ini_controls_global_log_level(pytester: Pytester) -> None:
+     pytester.makepyfile(
+         """
